@@ -161,11 +161,11 @@
     },
     "package_manifest": {
       "path": "package.json",
-      "sha256": "5cb083017c77ee76c4fa95206a4168bf26c748803f88ce4a2b6e8d36055a0797"
+      "sha256": "fdecf30f3cd0d3417ab0ba44fa1badea092865b64768e490cacca7462f5a0d3a"
     },
     "package_lock": {
       "path": "package-lock.json",
-      "sha256": "04998cf51d81c5652e9df6a333d8f56222a56c4afe02635ae09b9f3ecd4d6a3f"
+      "sha256": "dffb7b68c9c5147eb2b360d479611dfa402e812cf20a0797084db49339af8b66"
     },
     "core_tests": {
       "path": "test_perc_commitment_capture.js",

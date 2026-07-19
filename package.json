@@ -69,7 +69,6 @@
     "node": ">=20.19.0"
   },
   "dependencies": {
-    "@noble/post-quantum": "^0.4.0",
-    "mumpix": "1.0.29"
+    "@noble/post-quantum": "^0.4.0"
   }
 }
