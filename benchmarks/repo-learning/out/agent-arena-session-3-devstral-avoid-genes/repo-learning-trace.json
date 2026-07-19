@@ -1,0 +1,885 @@
+{
+  "generated_at": "2026-06-21T15:20:11.603Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqnxl4wr-8698731dd3850da4",
+    "created_at": "2026-06-21T15:18:06.363Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-3-devstral-avoid-genes",
+    "task_instances": [
+      "repo-long-horizon-bugfix"
+    ],
+    "config": {
+      "harness": "repo-learning-long-horizon",
+      "goal_type": "bugfix",
+      "provider": "llama-server",
+      "thinking_enabled": true,
+      "loop_agents": [
+        "generator",
+        "reviewer",
+        "sandbox-tester"
+      ],
+      "gene_selection": {
+        "selected_count": 3,
+        "include_experimental": false,
+        "historical_repo_genes": 0,
+        "policy_genes": 0,
+        "avoid_genes": 3
+      }
+    },
+    "run_config": {
+      "repo_path": "/workspace/agent-arena",
+      "validation_count": 2,
+      "turn_cap": 6,
+      "timeout_ms": 1200000
+    },
+    "payload_sha256": "0024e4a1e629170e34ecfdaddf0bbf046d53c59da969b7e3651f08609cf06a33",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "BAghvue3Jqx4TJCnhw83O6FjuvxcJ8IfjTV/OVl5+EUQ7mfNwSNyNSn8UoFszN8pf5iv9PG3D22Ghxb9CqJ71KBJjh2mwDG1MrW4qPzIwYpTZDzwlInMkB+5L/tZs7HP9YViuNDEy66Z3eR6tI4MFeG265Yfs0M6dsFtBh57Qwhoy9Rx8CRLinRQUjYIlnP3B30q7Q92BASY2ENdpAF8sxoHM5FYBkfhwudIIw4ig0blozFjYPDqH+P1lIw6xmldg4wjQUmlGlY2QdYIS7CV0/RsZaOpxxhSjbq0KFZ4gy+Z5RKJ6jchshCMmukSYu+ziHOl49adc+z26dEulx6eG11tfrdvgrJTlcF93Y5eWrCDMNv6hzC0dVzni2R1odX40+y9Z6ioiW8+l8ebmevBR5pEmyfMGDUHbW+iGOFzPtXrYLbHO2t5FnsKrapRaYI9tfB576gbmMg/JNdQABDWr7hZuvpq6ZCJEwmC7uKm11NZsYzW0/WoWQ8KNyOTv059ger0jlC5oLlB45RzWaBM5tZp54fVTdI2NTQLffWqWAx+MGiax/zztbl/y8kiPxAujnvHvFh7YWnyeB48avx/v5lda0jQG9AErumWClZIyCav5Ua3zCJkmC4WRCMmJcL74HsqQ8bpCCuylpm7kJoNtKnKL+UF8T2tsu8hpoMdO3x8j1cNGWn0BX/3YVE5tNvrpv8jowpZlC+LO/TJho1l+4a30PGLu27XijsH8eSt6iwEA3bC6PNhxcqhws/ANOWKFdYgAO50zy9hqSLBilxh2udYcbdk9PWuyWiXy5OOVk5NXvW5YfovLuB4VDMkyN9aUSytLYxSBIIPdKlwevFwyCwnLiV6Ht66Go4Xb/yXgJFdiWgrjFF/5Y86NDiGvzvQdQ7wlWteWIhSXGMiPSBlhAk8m8149+0Bzf5JDdyQfxNPExay9S0CseYcc23kUMtrwo1zWhIUJYR7VzTnZYkJxDTIiqFBD7Zaew73sTaZ58ePxnZtZO6pRSc046yEI8Zvm0R1BM/494T5gY/aIbLGPNTnEl8Yt5dDb4NW01aitBxArtWgFGvXsPUZDMzn1xFByQwhTtn6c8GF0idoyBGf2KSpi4T03OWmcUjGB16ffXOySJC+C6gToBlgSLLhP6jSKubeqSB6bxAGVwqMO+4G1Taiq4myR/YOjvLVnEQ9MCcdRV7Xii8zj+SfZ89jKEyyt9uGLe+bBV3G8V+sIcB2cuv7fRrnEzOCQb+X9Gzq1qNcqKEgzH9ajDuZOqJpaZqUXHNhoXA/mbeb7ZL9hftmaXeNhGQrfLJaavaHfGPtg6TrvHYd3ftyrj4P9K+65b9deE3pKzUmB6SHAXa8uTpnyVn7tMjQpGlrKFa3oU2DWxJU7Hn2DHAdyOfInuvEY7l6kOa8WF35vTP5C9uYnwPP90d4wtXtOEtPjWdbgj6iOxrXp1ksG86b4C+Ubyrc7ihyKxnUxdvpw1XsRx8E4J7aX+U0lWOZmh1FXaOvgCot+RP+BFM3T3YFmydZKN7KZ0pNzJg0nKwTe9/GiIeRQOpDv5XzGTqViVqAwrtjnpevOoJ+UdRpk9jZa+/1uzAK6WTzNR1AmqP1IZPWdNW8+UgmylISAV04YjJdkRt6kjtxxscYMHbifK1/B71ljyVnZ3Fus2gKAsohUDAxhw26QVC8rZE/CKlDMUUF5rK5EZc8cevB/WRU8QYyYRinKH9STdxK6RqxMnlZVKwfmt1SOZNolA==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/agent-arena",
+    "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+    "files_scanned": 11,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "agent-arena",
+      "private": true,
+      "scripts": {
+        "score": "node src/evaluate.js",
+        "test": "node test/arena.test.js",
+        "ci": "npm test && npm run score -- --json"
+      },
+      "dependencies": [],
+      "devDependencies": []
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ]
+  },
+  "goal_plan": {
+    "goal": "improve score above 49 without weakening arena rules or semantic checks; use negative MumpixDB arena avoid genes from prior failed sessions",
+    "goal_type": "bugfix",
+    "hypotheses": [
+      "Inspect failure path and nearby tests before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "README.md",
+      "package.json"
+    ],
+    "validation_commands": [
+      {
+        "phase": "test",
+        "command": "npm test",
+        "required": true
+      },
+      {
+        "phase": "semantic",
+        "semantic_check_id": "agent-arena-score",
+        "description": "Agent Arena deterministic score contract",
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-bugfix-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "failure-reader",
+          "role": "reason over failing behavior"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 7
+    },
+    "candidate_agent_count": 7,
+    "kv_pool": {
+      "model_id": "shared-model",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 4096,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 7,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "gene_selection": {
+    "policy_history": {
+      "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+      "history_loaded": true,
+      "history_reason": "ok",
+      "include_experimental": false,
+      "selected_count": 0,
+      "genes": []
+    },
+    "historical_repo_traces": {
+      "out_root": "/workspace/mumpixDB/benchmarks/repo-learning/out",
+      "selected_count": 0,
+      "genes": [],
+      "reason": "no_matching_verified_repo_traces"
+    },
+    "agent_arena_avoid": {
+      "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+      "selected_count": 3,
+      "genes": [
+        {
+          "gene_id": "avoid:avoid-score-regressing-strategy-edits",
+          "trigger_signature": {
+            "family_id": "avoid-score-regressing-strategy-edits",
+            "sector_id": "agent-arena/negative-strategy",
+            "status": "avoid_candidate_needs_review",
+            "evidence_type": "negative"
+          },
+          "fix_shape": [
+            "avoid-prior-failed-strategy",
+            "preserve-score-floor",
+            "validate-per-scenario-before-acceptance"
+          ],
+          "gene_format": "repo-negative-policy",
+          "sequence_confidence": 0.7,
+          "trigger_confidence": 0.7,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "avoid_policy_hint",
+                "args": {
+                  "value": "Avoid prior failed Agent Arena pattern avoid-score-regressing-strategy-edits: A strategy edit scored below the accepted baseline and must not become positive promotion evidence."
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "agent-arena-negative:avoid-score-regressing-strategy-edits",
+            "status": "avoid_candidate_needs_review",
+            "prompt_mode": "minimal",
+            "evidence_type": "negative",
+            "evidence": {
+              "observations": 13,
+              "distinct_sessions": 3,
+              "best_failed_score": 45,
+              "worst_score": 12,
+              "score_floor": 50,
+              "pass_safe": false
+            }
+          },
+          "source": {
+            "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+            "score_floor": 50,
+            "baseline_score": 49
+          }
+        },
+        {
+          "gene_id": "avoid:avoid-round-trip-value-without-route-planning",
+          "trigger_signature": {
+            "family_id": "avoid-round-trip-value-without-route-planning",
+            "sector_id": "agent-arena/negative-strategy",
+            "status": "avoid_candidate_needs_review",
+            "evidence_type": "negative"
+          },
+          "fix_shape": [
+            "avoid-prior-failed-strategy",
+            "preserve-score-floor",
+            "validate-per-scenario-before-acceptance"
+          ],
+          "gene_format": "repo-negative-policy",
+          "sequence_confidence": 0.7,
+          "trigger_confidence": 0.7,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "avoid_policy_hint",
+                "args": {
+                  "value": "Avoid prior failed Agent Arena pattern avoid-round-trip-value-without-route-planning: Round-trip value hints recurred in failed attempts; use them only with explicit route planning."
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "agent-arena-negative:avoid-round-trip-value-without-route-planning",
+            "status": "avoid_candidate_needs_review",
+            "prompt_mode": "minimal",
+            "evidence_type": "negative",
+            "evidence": {
+              "observations": 6,
+              "distinct_sessions": 1,
+              "best_failed_score": 45,
+              "worst_score": 15,
+              "score_floor": 50,
+              "pass_safe": false
+            }
+          },
+          "source": {
+            "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+            "score_floor": 50,
+            "baseline_score": 49
+          }
+        },
+        {
+          "gene_id": "avoid:avoid-local-hazard-penalty-without-route-safety",
+          "trigger_signature": {
+            "family_id": "avoid-local-hazard-penalty-without-route-safety",
+            "sector_id": "agent-arena/negative-strategy",
+            "status": "avoid_candidate_needs_review",
+            "evidence_type": "negative"
+          },
+          "fix_shape": [
+            "avoid-prior-failed-strategy",
+            "preserve-score-floor",
+            "validate-per-scenario-before-acceptance"
+          ],
+          "gene_format": "repo-negative-policy",
+          "sequence_confidence": 0.7,
+          "trigger_confidence": 0.7,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "avoid_policy_hint",
+                "args": {
+                  "value": "Avoid prior failed Agent Arena pattern avoid-local-hazard-penalty-without-route-safety: Hazard-heavy scenarios regressed when local penalties were used without route-level safety."
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "agent-arena-negative:avoid-local-hazard-penalty-without-route-safety",
+            "status": "avoid_candidate_needs_review",
+            "prompt_mode": "minimal",
+            "evidence_type": "negative",
+            "evidence": {
+              "observations": 5,
+              "distinct_sessions": 1,
+              "best_failed_score": 19,
+              "worst_score": 15,
+              "score_floor": 50,
+              "pass_safe": false
+            }
+          },
+          "source": {
+            "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+            "score_floor": 50,
+            "baseline_score": 49
+          }
+        }
+      ],
+      "reason": "ok"
+    },
+    "include_experimental": false,
+    "selected_count": 3,
+    "genes": [
+      {
+        "gene_id": "avoid:avoid-score-regressing-strategy-edits",
+        "trigger_signature": {
+          "family_id": "avoid-score-regressing-strategy-edits",
+          "sector_id": "agent-arena/negative-strategy",
+          "status": "avoid_candidate_needs_review",
+          "evidence_type": "negative"
+        },
+        "fix_shape": [
+          "avoid-prior-failed-strategy",
+          "preserve-score-floor",
+          "validate-per-scenario-before-acceptance"
+        ],
+        "gene_format": "repo-negative-policy",
+        "sequence_confidence": 0.7,
+        "trigger_confidence": 0.7,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "avoid_policy_hint",
+              "args": {
+                "value": "Avoid prior failed Agent Arena pattern avoid-score-regressing-strategy-edits: A strategy edit scored below the accepted baseline and must not become positive promotion evidence."
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "agent-arena-negative:avoid-score-regressing-strategy-edits",
+          "status": "avoid_candidate_needs_review",
+          "prompt_mode": "minimal",
+          "evidence_type": "negative",
+          "evidence": {
+            "observations": 13,
+            "distinct_sessions": 3,
+            "best_failed_score": 45,
+            "worst_score": 12,
+            "score_floor": 50,
+            "pass_safe": false
+          }
+        },
+        "source": {
+          "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+          "score_floor": 50,
+          "baseline_score": 49
+        }
+      },
+      {
+        "gene_id": "avoid:avoid-round-trip-value-without-route-planning",
+        "trigger_signature": {
+          "family_id": "avoid-round-trip-value-without-route-planning",
+          "sector_id": "agent-arena/negative-strategy",
+          "status": "avoid_candidate_needs_review",
+          "evidence_type": "negative"
+        },
+        "fix_shape": [
+          "avoid-prior-failed-strategy",
+          "preserve-score-floor",
+          "validate-per-scenario-before-acceptance"
+        ],
+        "gene_format": "repo-negative-policy",
+        "sequence_confidence": 0.7,
+        "trigger_confidence": 0.7,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "avoid_policy_hint",
+              "args": {
+                "value": "Avoid prior failed Agent Arena pattern avoid-round-trip-value-without-route-planning: Round-trip value hints recurred in failed attempts; use them only with explicit route planning."
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "agent-arena-negative:avoid-round-trip-value-without-route-planning",
+          "status": "avoid_candidate_needs_review",
+          "prompt_mode": "minimal",
+          "evidence_type": "negative",
+          "evidence": {
+            "observations": 6,
+            "distinct_sessions": 1,
+            "best_failed_score": 45,
+            "worst_score": 15,
+            "score_floor": 50,
+            "pass_safe": false
+          }
+        },
+        "source": {
+          "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+          "score_floor": 50,
+          "baseline_score": 49
+        }
+      },
+      {
+        "gene_id": "avoid:avoid-local-hazard-penalty-without-route-safety",
+        "trigger_signature": {
+          "family_id": "avoid-local-hazard-penalty-without-route-safety",
+          "sector_id": "agent-arena/negative-strategy",
+          "status": "avoid_candidate_needs_review",
+          "evidence_type": "negative"
+        },
+        "fix_shape": [
+          "avoid-prior-failed-strategy",
+          "preserve-score-floor",
+          "validate-per-scenario-before-acceptance"
+        ],
+        "gene_format": "repo-negative-policy",
+        "sequence_confidence": 0.7,
+        "trigger_confidence": 0.7,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "avoid_policy_hint",
+              "args": {
+                "value": "Avoid prior failed Agent Arena pattern avoid-local-hazard-penalty-without-route-safety: Hazard-heavy scenarios regressed when local penalties were used without route-level safety."
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "agent-arena-negative:avoid-local-hazard-penalty-without-route-safety",
+          "status": "avoid_candidate_needs_review",
+          "prompt_mode": "minimal",
+          "evidence_type": "negative",
+          "evidence": {
+            "observations": 5,
+            "distinct_sessions": 1,
+            "best_failed_score": 19,
+            "worst_score": 15,
+            "score_floor": 50,
+            "pass_safe": false
+          }
+        },
+        "source": {
+          "report_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-avoid-candidates/agent-arena-avoid-candidates.json",
+          "score_floor": 50,
+          "baseline_score": 49
+        }
+      }
+    ],
+    "gene_pack": {
+      "gene_id": "repo-policy-pack:avoid:avoid-score-regressing-strategy-edits+avoid:avoid-round-trip-value-without-route-planning+avoid:avoid-local-hazard-penalty-without-route-safety",
+      "gene_format": "repo-policy-pack",
+      "sequence_count": 3,
+      "statuses": [
+        "avoid_candidate_needs_review"
+      ]
+    }
+  },
+  "long_horizon": {
+    "provider": "llama-server",
+    "thinking_enabled": true,
+    "loop_agents": [
+      "generator",
+      "reviewer",
+      "sandbox-tester"
+    ],
+    "turn_cap": 6,
+    "turns_used": 6,
+    "cap_status": "turn_cap",
+    "token_usage": {
+      "prompt": 10262,
+      "completion": 1192,
+      "total": 11454
+    },
+    "token_source": "llama-server-completion-sum",
+    "wall_ms": 122217,
+    "passed": false,
+    "changed": true,
+    "files_changed": [
+      "src/bots/strategy.js"
+    ],
+    "diff_stat": "src/bots/strategy.js | 9 +++++++--\n 1 file changed, 7 insertions(+), 2 deletions(-)",
+    "diff_bytes": 964,
+    "work_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-3-devstral-avoid-genes/worktrees/0001-repo-long-horizon-bugfix",
+    "validation_command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+    "test": {
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "code": 1,
+      "timed_out": false,
+      "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=37\n",
+      "stderr_tail": "Agent Arena semantic check failed: score 37 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-6 banked=8 hazards=8 visited=40\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 5002,
+          "completion": 555,
+          "total": 5557
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=2 banked=14 hazards=7 visited=38\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 2,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 1,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 1,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": null,
+        "token_usage": null,
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=2 banked=14 hazards=7 visited=38\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 3,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 1,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 1,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": null,
+        "token_usage": null,
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=2 banked=14 hazards=7 visited=38\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 4,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 5260,
+          "completion": 637,
+          "total": 5897
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 9 +++++++--\n 1 file changed, 7 insertions(+), 2 deletions(-)",
+          "diff_bytes": 964
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=37\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 37 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-6 banked=8 hazards=8 visited=40\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 5,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 1,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 1,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": null,
+        "token_usage": null,
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 9 +++++++--\n 1 file changed, 7 insertions(+), 2 deletions(-)",
+          "diff_bytes": 964
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=37\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 37 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-6 banked=8 hazards=8 visited=40\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 6,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 1,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 1,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": null,
+        "token_usage": null,
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 9 +++++++--\n 1 file changed, 7 insertions(+), 2 deletions(-)",
+          "diff_bytes": 964
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=37\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 37 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-6 banked=8 hazards=8 visited=40\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      }
+    ],
+    "last_message": "{\"error\":{\"code\":400,\"message\":\"request (16006 tokens) exceeds the available context size (8192 tokens), try increasing it\",\"type\":\"exceed_context_size_error\",\"n_prompt_tokens\":16006,\"n_ctx\":8192}}"
+  },
+  "outcome": {
+    "executed": true,
+    "required_passed": false,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-3-devstral-avoid-genes/repo-long-horizon-trace.json"
+  },
+  "validation_results": [
+    {
+      "phase": "long-horizon-agent",
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "required": true,
+      "result": {
+        "code": 1,
+        "timed_out": false,
+        "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=37\n",
+        "stderr_tail": "Agent Arena semantic check failed: score 37 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-6 banked=8 hazards=8 visited=40\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      }
+    }
+  ]
+}

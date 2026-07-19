@@ -1,0 +1,9 @@
+node_modules/
+docs/reproduction/perc-real-data-v1/provider-config.json
+docs/reproduction/perc-real-data-v1/output/
+evidence-manifest.json
+independent-report.json
+verification-policy.json
+*.tsq
+*.tsr
+*.der

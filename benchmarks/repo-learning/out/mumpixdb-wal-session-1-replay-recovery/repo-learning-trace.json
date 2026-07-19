@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-06-22T18:03:27.482Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqpixmqw-ac988fdda89a2a95",
+    "created_at": "2026-06-22T18:03:27.464Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/mumpixdb-wal-session-1-replay-recovery",
+    "task_instances": [
+      "mumpixdb-wal-session-1-replay-recovery"
+    ],
+    "config": {
+      "harness": "mumpixdb-wal-crash-safety-session",
+      "domain": "mumpixdb-wal",
+      "goal_type": "bugfix",
+      "improvement": "wal-replay-recovery-contract"
+    },
+    "run_config": {
+      "package_root": "/workspace/cheap/mumpix_npm_publish/package",
+      "source_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/store.js",
+      "source_sha256": "73f184c6625d1d5ce17e7fe0897106c5a4e6e345f0ddc3f3a262734a9b706295",
+      "wal_writer_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/wal-writer.js",
+      "wal_writer_sha256": "749eaa264026f92889d6361e53b16a04cb7fa80ca77dd712a6ca4b0f5e0cac61",
+      "checker_status": 0,
+      "score": 100,
+      "cases": 3
+    },
+    "payload_sha256": "4d416c0d7c25307c9588cdd1e765a893caf0f07bda2a0f6ed26bba559af697d8",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "a4l12S7H1X38PnnfvtnwZt63UkMxEb0GNvpN1bZLYh8jgOSCX2yMQTRF/sogmdr5puNpw/WqGoe9tqnVoamcQ0UCxfZjslrJew1LYHiX6qYYhlukVZSKMD4o02CZfLcGX9AeSlP2wuUCmRL3YoOHX86k5/zhKgZ1MRniprn8I+BMu6uzKA3J9U61A168NyNR/6CCqhg4+B57UQWBm3jFtA/6z6l66qspoHpJ++YghlKx1eiF2oA35mF/m+n/9zoJVaXFTFBtdEHSCyG5c+KonYgK4/XwemJuG6ptsD0KgRBRNLyLa4Ddu9InNiWpB/D1qdev1dX2iIIkfWD4fL55z7cuQOlmyJQmlpfxfkvJlm36NefHMutxktFVzn8FS4zcHX9pG1A3Z5BsgvJVlYz2t+whOGFiB/5Zxfn/5HItI9wC3f9sfKI2EzejCkYvGjRUsc74/u9IoFDRxBYJuQt6bIK/CgAF84yS/i9g8R+GsOF7qcMbfGo+3MUfCioArMLU4/NImw8HLCfKLOe6S5Kb/jSKw2KxqIxF5LjybYDRgTkCi12jOysp5UCxllCFiKp8c3HO9+7eO9VdRCLbLBo1c2BnFuStpOkxNSFdHafpOULGTrzC6VGGs/yE10BYaBrq26bfDEkWr6VqEAY4jWozQ/IOj6UjTQALRmQPNKVVdHOTwFEnFsx2XQp7VCvPreEZmWHQPenK1saN2nVEoytx9xLmbl6tGuav/WiLeZw5PFHmI7hwNEAbAFkIZcz3hRlUHRcqYghE0rPL7YRlsOROr/C3/AqpSh1uWL+bkHWcKsUHmqpi2q939n6peXo/CJCfSxtypYYxrBKUG1nyw4JHbOjdAp+BcB6kHes9LDe1VzP9kKFzel+aIxhzf6KZO4BIIzlx8GIlRreHVshPAOGBxUeUWkoROa0Gbv+aCmnWYJFSDiJf4RyGxXOWBPUitShjTSxijjEuoknW+zR+xUhlolF7oXgLInj+Zg3DdYEoRJnmFRQpEGRgqSX5fBQXtfzEnuDKOZvXSbWtJrh/zWgQwnMqQunHkmEi3T4cTjofHdNK8EotRnR4LpkczZYHh5m9J4XuV9c5UITzPM1+adh4xlrVk+ZqVtISOQTkHBlg80KZMkJ3K0R724PAT00bB8oCiBc42pbMY5I8X5Sv4w3R5kPbEUORqKYcMcuOJt2iR8nOMH8bKVA6rTH84EKvqXtbNHTpSnk0bl53KRLBcTxTWHk4QdOM/fbOCvY3cd43Tb9/AweJ1Saadscw0ndju5mYYANiliM0WUQizRCfEde8uxaoXuN89Xsv0vibDXgYWTDzqC8mWeGoVFDGVdl66e7OMoKKmso5sUEJrZzY0hRfc62CGGNKDJB2YbxRMwoFHiOW1DzqFj/Ts/KCI6CnOeUXj7b1AuLyK697e9KRpqqj496r/MUWCLm27FxUmg93pY+giw4PpgaFfOm+u87curAwf21q2gaEdWMCGhckP5glbQUVYVBX4W6Mowd4xkzYL1FdmKQKCEi3tqK7xwLHgyMG8/JXSBtBZFtrR5JNswB7yg5izPFYLWFRrmHUC0sqLcCdf+zjUOjpfUD2wJviaSoVwo6u0QgYQuZBMAhpzr98aupjtUpL3YltZJtF+OHOIDVIVd2wCN/xPQVOUT5RuvF22LtY5e4WcqXVn5ycnE0tnfo225P4BrOkBTtJlMhho1HFJMjvyHl/b0crau7AC0nXlgpk5lMfnQejrNEe8yrDNg==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/cheap/mumpix_npm_publish/package",
+    "repo_hash": "4bab973ffdcb63056a8a2a916b85d694f8c090abbd86ab7d9f860b31b19cd459",
+    "files_scanned": 49,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "mumpixdb-wal",
+      "private": false,
+      "scripts": {
+        "test:license-modes": "node ./scripts/test-license-modes.cjs"
+      },
+      "dependencies": [],
+      "devDependencies": [],
+      "actualName": "mumpix"
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [
+      "src/index.js",
+      "bin/mumpix.js"
+    ],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ],
+    "domain": "mumpixdb-wal",
+    "package_actual_name": "mumpix"
+  },
+  "goal_plan": {
+    "goal": "record first MumpixDB WAL crash-safety session for replay and recovery",
+    "goal_type": "bugfix",
+    "hypotheses": [
+      "Inspect failure path and nearby tests before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "src/index.js",
+      "bin/mumpix.js"
+    ],
+    "validation_commands": [
+      {
+        "phase": "semantic",
+        "semantic_check_id": "mumpixdb-wal-crash-safety",
+        "description": "MumpixDB WAL replay and crash-safety contract",
+        "command": "MUMPIX_WAL_PACKAGE_ROOT=\"/workspace/cheap/mumpix_npm_publish/package\" node \"/workspace/mumpixDB/benchmarks/repo-learning/check-mumpixdb-wal.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-bugfix-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "failure-reader",
+          "role": "reason over failing behavior"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 7
+    },
+    "candidate_agent_count": 7,
+    "kv_pool": {
+      "model_id": "shared-model",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 4096,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 7,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "collapse_replay": {
+    "collapse_count": 0,
+    "collapses": []
+  },
+  "wal_session": {
+    "domain": "mumpixdb-wal",
+    "improvement": "wal-replay-recovery-contract",
+    "session_id": "mumpixdb-wal-session-1-replay-recovery",
+    "source_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/store.js",
+    "source_sha256": "73f184c6625d1d5ce17e7fe0897106c5a4e6e345f0ddc3f3a262734a9b706295",
+    "wal_writer_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/wal-writer.js",
+    "wal_writer_sha256": "749eaa264026f92889d6361e53b16a04cb7fa80ca77dd712a6ca4b0f5e0cac61",
+    "score_line": "score=100 domain=mumpixdb-wal packageRoot=/workspace/cheap/mumpix_npm_publish/package cases=3 validReplayRecords=2 invalidWalRejected=true tailRecoveryRecords=2 walCleared=true genes=replay-wal-before-index-rebuild,reject-invalid-wal-tail,preserve-committed-state-after-tail-recovery",
+    "metrics": {
+      "score": 100,
+      "domain": "mumpixdb-wal",
+      "packageRoot": "/workspace/cheap/mumpix_npm_publish/package",
+      "cases": 3,
+      "validReplayRecords": 2,
+      "invalidWalRejected": true,
+      "tailRecoveryRecords": 2,
+      "walCleared": true,
+      "genes": [
+        "replay-wal-before-index-rebuild",
+        "reject-invalid-wal-tail",
+        "preserve-committed-state-after-tail-recovery"
+      ]
+    },
+    "promoted": false,
+    "promotion_reason": "first_verified_session_requires_two_more_sessions_and_review"
+  },
+  "validation_results": [
+    {
+      "phase": "semantic",
+      "semantic_check_id": "mumpixdb-wal-crash-safety",
+      "command": "MUMPIX_WAL_PACKAGE_ROOT=\"/workspace/cheap/mumpix_npm_publish/package\" node \"/workspace/mumpixDB/benchmarks/repo-learning/check-mumpixdb-wal.js\"",
+      "required": true,
+      "result": {
+        "code": 0,
+        "timed_out": false,
+        "stdout_tail": "score=100 domain=mumpixdb-wal packageRoot=/workspace/cheap/mumpix_npm_publish/package cases=3 validReplayRecords=2 invalidWalRejected=true tailRecoveryRecords=2 walCleared=true genes=replay-wal-before-index-rebuild,reject-invalid-wal-tail,preserve-committed-state-after-tail-recovery",
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "outcome": {
+    "executed": true,
+    "required_passed": true,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/mumpixdb-wal-session-1-replay-recovery/repo-learning-trace.json"
+  }
+}

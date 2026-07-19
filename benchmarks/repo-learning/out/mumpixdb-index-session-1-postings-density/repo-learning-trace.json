@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-06-22T18:03:26.843Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqpixm96-5807a01c51d7cde1",
+    "created_at": "2026-06-22T18:03:26.826Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/mumpixdb-index-session-1-postings-density",
+    "task_instances": [
+      "mumpixdb-index-session-1-postings-density"
+    ],
+    "config": {
+      "harness": "mumpixdb-index-improvement-session",
+      "domain": "mumpixdb-index",
+      "goal_type": "maintenance",
+      "improvement": "postings-density-index-diagnostics"
+    },
+    "run_config": {
+      "package_root": "/workspace/cheap/mumpix_npm_publish/package",
+      "source_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/inverted-index.js",
+      "source_sha256": "4789881adbc2223d25ca941fa3fb785bcd7532a834dd7ffd579f08be9fd777f6",
+      "checker_status": 0,
+      "score": 100,
+      "diagnostics": "postings-density"
+    },
+    "payload_sha256": "e2ef12d70216b1a33992f6135b1007c8236d765efa5ed162729f8094cfb5c946",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "c+N4Hu6hfdzws4L0o9VrkN1VU3L3Nh/j+byGiU3syvwA/tIoBATHjZS3A1+FewIwkA5w8ZfocvoOt3y7TCFAFS7Pclvp8l7eZiotjGbXELhoG0grGowt4L5JlcdVRH8j/v6uIfA3Kn9SKOC3n9Mz8d+Vr4eKUtmcz1vUW/ag1vpz6ioqqD98K4/+Y9m7ypIQROjTXk17iafqSWeHoBe8LbziW2QKwccXeAf7TzC/0Kh9z4yV4/TtEdZc20xy+bWlEdpzkAePAv5xOKWl5aehZ6C1jAFfz2FvAzixb4ilGpT1ljd3rqZiGn0lRnvUvJOT9ETtXA78TkvXtM4gS3wkZk8i3g0M0HJtVWzaUn80oSBxLIcA1O0PxDpUaT5g/2NiIB6pK7I3G8/GpEp0xsfUIpMZ3CPWYwQV0NK79Q24gPlHiWDQ4dV8lDrUXFKzIWvJ0UJF90l9PbRax77yHve3skEDoq9RRPQ14zAcMbwKDVTxOEaL31ED4gC4FBlk2sb5SrvyB/WVLHG28CDUDT7nq/NN1tYUBNIAtR0DnAFn5/NeTY6zwdLYe8/n4rOA4AS1s/RbdLQaDQ8si9yRrJv+NT9HHiiEEoezqqCByd67cSkAUQsCT1TnvX0Bqd1w59y9IGlcZ/8ReFLJUZK1jQ185VRl1R7/fKCbRZ7AcdeHQS4E1ghBvZGDy9R2ZkhyaihJFTdsX310U2Ub3VelXD9Qb6Bj8820iPsPJJ3OBcHnTN4th3a5kXvCbfH0sAlL1f8C3+c648QlDvkTZhiArCzAVjLF0V1k/metB+b2GeeiZTfwVeqKe6cSwJk3exSs/5fCAtSwaH1Aou/kJhiUf0DCKW+SobWB7DPRIFgQZQ0pGgAdDa0I5qX58ZtFDsOhb9QKP5Chnm8e05clOD3FU4y36jdFu+3X2pl1xzeSZ3IJyCoDNrin8MJjIoordIoGYVuMJbZAXnwffCA92KFI87QJ8qaEzSRRFrU5EiJ7zt3wtMHEDpdIHuIKPACe2fncPalXrxTOSFG8g3Hq+Ebm5OXF0RRjcfn3QPVGCdMakbVYSE/oG9kSllYjZl1Ogi5dKkNb7WU65jk4dy85WqtafAZCYdL9t1/DOaIkC8KZzhVdq0TCOMSQp6QSilBMDmXrph5ELEJ7bveMjUFukw/Bbsl4qgPsPBT45r0le71kx2Dqsl0yPQiawPrDXswJomRbNCYUcyVoA5FpQzPa2el6pKU3c0NPtdlBVGE8n3YqcnXVAuS0J2zfFrodjFh2QuSwE73ADmtBZi7Oh9DKeq05D0/WeFgvu32pw8cKBchKT7tP6cgtNC92iZFT2Nin+ljkbY7OhYWlbugrB+CYBkthF1TAX2T92PqPNq3vDBRapO/gatpbQREvcIyyGlxoAWPznS0yMjAFZxMHv6oRcoHWB1MbD1xDsBy7JxFMigHvElMGqfYlRs5fnvM6hdvgHcjVWpT3Frcor5zfAmpsscPkq7dXnZKkfLKZriyZi+MrDp+WhhQ5vpNJ7LHnVIb3hp9/qYbjpHXXEH2r4uzDwz3huPZVoicGtmcE1F22HVgf0tgU3bqKLKAulEhXSXob9U1Q229iJEaXq8PpBYjA+nPEfEPbCpozM2CwoQhQai57KZfTrS44Lhjo9rbXRum3A6ornU/4+6RS61DPifklYt/L+WRLahcj5+K4mC938wuHuj89SL3l6bg1RgUSk4TkP0D1Qv1ueCC9+ipO6X6ZiHVeb9+vfg==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/cheap/mumpix_npm_publish/package",
+    "repo_hash": "4bab973ffdcb63056a8a2a916b85d694f8c090abbd86ab7d9f860b31b19cd459",
+    "files_scanned": 49,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "mumpixdb-index",
+      "private": false,
+      "scripts": {
+        "test:license-modes": "node ./scripts/test-license-modes.cjs"
+      },
+      "dependencies": [],
+      "devDependencies": [],
+      "actualName": "mumpix"
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [
+      "src/index.js",
+      "bin/mumpix.js"
+    ],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ],
+    "domain": "mumpixdb-index",
+    "package_actual_name": "mumpix"
+  },
+  "goal_plan": {
+    "goal": "record first MumpixDB index improvement session for postings-density diagnostics",
+    "goal_type": "maintenance",
+    "hypotheses": [
+      "Inspect entrypoints and existing conventions before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "src/index.js",
+      "bin/mumpix.js"
+    ],
+    "validation_commands": [
+      {
+        "phase": "semantic",
+        "semantic_check_id": "mumpixdb-index-score",
+        "description": "MumpixDB persistent recall-index contract",
+        "command": "MUMPIX_INDEX_PACKAGE_ROOT=\"/workspace/cheap/mumpix_npm_publish/package\" MUMPIX_INDEX_SESSION_MODE=\"postings-density\" node \"/workspace/mumpixDB/benchmarks/repo-learning/check-mumpixdb-index.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "candidate_agent_count": 6,
+    "kv_pool": {
+      "model_id": "shared-model",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 4096,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 6,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "collapse_replay": {
+    "collapse_count": 0,
+    "collapses": []
+  },
+  "index_session": {
+    "domain": "mumpixdb-index",
+    "improvement": "postings-density-index-diagnostics",
+    "session_id": "mumpixdb-index-session-1-postings-density",
+    "source_file": "/workspace/cheap/mumpix_npm_publish/package/src/core/inverted-index.js",
+    "source_sha256": "4789881adbc2223d25ca941fa3fb785bcd7532a834dd7ffd579f08be9fd777f6",
+    "score_line": "score=100 records=240 terms=499 highWaterSeq=240 sidecarBytes=17926 diagnostics=postings-density totalPostings=962 avgPostingsPerTerm=1.9279 maxPostingsPerTerm=48 genes=preserve-persistent-inverted-index-sidecar,prefer-candidate-capped-indexed-recall",
+    "metrics": {
+      "score": 100,
+      "records": 240,
+      "terms": 499,
+      "highWaterSeq": 240,
+      "sidecarBytes": 17926,
+      "diagnostics": "postings-density",
+      "totalPostings": 962,
+      "avgPostingsPerTerm": 1.9279,
+      "maxPostingsPerTerm": 48,
+      "genes": [
+        "preserve-persistent-inverted-index-sidecar",
+        "prefer-candidate-capped-indexed-recall"
+      ]
+    },
+    "promoted": false,
+    "promotion_reason": "first_verified_session_requires_two_more_sessions_and_review"
+  },
+  "validation_results": [
+    {
+      "phase": "semantic",
+      "semantic_check_id": "mumpixdb-index-score",
+      "command": "MUMPIX_INDEX_PACKAGE_ROOT=\"/workspace/cheap/mumpix_npm_publish/package\" MUMPIX_INDEX_SESSION_MODE=\"postings-density\" node \"/workspace/mumpixDB/benchmarks/repo-learning/check-mumpixdb-index.js\"",
+      "required": true,
+      "result": {
+        "code": 0,
+        "timed_out": false,
+        "stdout_tail": "score=100 records=240 terms=499 highWaterSeq=240 sidecarBytes=17926 diagnostics=postings-density totalPostings=962 avgPostingsPerTerm=1.9279 maxPostingsPerTerm=48 genes=preserve-persistent-inverted-index-sidecar,prefer-candidate-capped-indexed-recall",
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "outcome": {
+    "executed": true,
+    "required_passed": true,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/mumpixdb-index-session-1-postings-density/repo-learning-trace.json"
+  }
+}

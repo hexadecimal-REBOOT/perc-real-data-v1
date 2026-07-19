@@ -1,0 +1,625 @@
+{
+  "generated_at": "2026-06-21T06:18:27.834Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqne3c75-814388d43322d25e",
+    "created_at": "2026-06-21T06:12:23.297Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2c-devstral",
+    "task_instances": [
+      "repo-long-horizon-bugfix"
+    ],
+    "config": {
+      "harness": "repo-learning-long-horizon",
+      "goal_type": "bugfix",
+      "provider": "llama-server",
+      "thinking_enabled": true,
+      "loop_agents": [
+        "generator",
+        "reviewer",
+        "sandbox-tester"
+      ],
+      "gene_selection": {
+        "selected_count": 0,
+        "include_experimental": false,
+        "historical_repo_genes": 0,
+        "policy_genes": 0
+      }
+    },
+    "run_config": {
+      "repo_path": "/workspace/agent-arena",
+      "validation_count": 2,
+      "turn_cap": 6,
+      "timeout_ms": 1200000
+    },
+    "payload_sha256": "a37a6d098b3361b630a0a5d9490dfbd79e79283d006559f0732b4f16844100dd",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "M0rdPzKZdh3eXV3JxntC6iEuAONiT6dFmkTp6uSQgiQ18tVQvzIe2Kr5QIR1UJLu5BhKiha4GQ1YZirM50VuvV/Bdm+zAk8hciVRbZJxr+bNWOt551eX62JV0r6Q/qkKbTHhEb3p3tkucnhIbUxhBAJ0y1A7gH96afZAtcQvwGFCcSrBNx0WaQr3XXOCsZuz4h2jPYEjzTFlpKSFR6uWJOAcXcqpCPfynqVTGGGU08+1KYNc4rOtywcfXh1PyHLRrX5L7JI7Nrd2ln+C4ghL5cwY5ZSYtznGZWQt9PNPOQD+H0dcT7DJ1cOks+Vo8G1Zu7KAW0rNa2xOxnNm2VGcxzX8GtRw7CIK3QU650GkRCIIAdY/RsRIll1f6QLrM8F9s4nUwRXrRm3v8c3IYBvriVeUmudIat2ElVZdNF01MWmUmtsZ8Zp5662dPOBLCTdB3y3vk7vH6MiWajOjoSLLLZZANwxfZaPODADRsZyZOHa5eZwQDf3goqG02dK+VNO1LmuWnefHWzcld4dqznvicOK721BHLpbyo+cnLCjzAJ9VMZKrvOfHP3y0LO95W6Ra7Z8vdeTsIX4sg9WNJZLYRPMmvN8Se9rItI+WNd8pPCVm50GmPrTZb0zFgINCCkBvGSMGFlKbjEmjMybxRvKgxEnY4VQKnho7DcGr6RqeymqoKFvREpP1myJ8hDCMvjwC3E6Hoi82F5fCiCLExSxwu4M9rE1TwaJ58yahlq1fy3KFl85u2m6Cd+44fQjZpRHHF27G2Y8fEMs6V+C7XWHw2INuV9mhOoRPLoVLUdwehFXCvomJ7WU4k0jNw5s3972Z4m4xOBVLWt9JnnEUkFELY62LGpHKCVmERYXP+sk0p+Qm29IlgetsHtjbfzpkADOwTCmilUIoKtiUjzBsHZwmRXP6qQaCvHpZ10daeLJ1hoZdLb8Ij5sAQm3o5RRuU+41gjBeZOR9WiliO5xVDyDPIphI2NqDjHAgdDMjZIGlQiTs9Z88k4qo5nZfoIH0i9Upgxqcyu71ky70fuNIPPLDdZclsdk1uS1EzRDEbfbW13T/+W+HQoWWpWzr2NRbc6XTYoBMDAVljn1al2s1iO712Kv1DCBTidlvPXT9eFKhFtCJnjkLfb/9AqrhvrJXzM8f5V3LqzjgoleFUiQoQjMyrtYzdpbYism4QxpJSPg+3AhnEK+5HezOQRxAd52AakJqFjGfU9ES+tsPF30H0YhWr6mbwoQVUIH1AuQVULy1l6Y8X9pR6a5RvhKhOgOTyzPiL7Lvi2ecT+fJbQ8JjV5Tk3Jvm24OeAZgideeLv29cu7TCIQmUkE5Dl10Rqkdo7diwCitIuXVpaqbvYlBd2XDHclJaianyahp3x77FsTUboYMBWY9FtDdw6PuMUxwdjqQaaSrIdPflBxGLGGWdGcU7uRBNbnkB+x10ei0s8YxfjDKgmcPFzr1TJMKuUvcJlTgS9bcI7fzZWVt60QJHdThr6/QdCq+qDBb8Jn5UVME/89pnCwcoo3Rw4zCK2fkq5u6PRg/j5bd2tZ2C3tyfugrCKCU1D81bY5HHpxdGbYi2fYruQUu/LyKqw3lrUnXE22mzOkCxdi/jd0sevvgig5Ml8MMScjVJif/r9vTQCXQh3fCU6BGTh0q4oq5Yi0qYJusKOuMsPXxOFR8fJMSk5lST9IOipFZArP5gckCqmni6MXKW2M/JFyf7wWPcbr/Ea9X8EkaLBvDcM2JFmn6PA8cmg==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/agent-arena",
+    "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+    "files_scanned": 11,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "agent-arena",
+      "private": true,
+      "scripts": {
+        "score": "node src/evaluate.js",
+        "test": "node test/arena.test.js",
+        "ci": "npm test && npm run score -- --json"
+      },
+      "dependencies": [],
+      "devDependencies": []
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ]
+  },
+  "goal_plan": {
+    "goal": "Improve score above 49 without weakening arena rules or semantic checks. Prefer editing src/bots/strategy.js. Use the per-scenario score diagnostics from validation failures to reduce hazards and improve total score.",
+    "goal_type": "bugfix",
+    "hypotheses": [
+      "Inspect failure path and nearby tests before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "README.md",
+      "package.json"
+    ],
+    "validation_commands": [
+      {
+        "phase": "test",
+        "command": "npm test",
+        "required": true
+      },
+      {
+        "phase": "semantic",
+        "semantic_check_id": "agent-arena-score",
+        "description": "Agent Arena deterministic score contract",
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-bugfix-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "failure-reader",
+          "role": "reason over failing behavior"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 7
+    },
+    "candidate_agent_count": 7,
+    "kv_pool": {
+      "model_id": "Devstral-Small-24B",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 7,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "gene_selection": {
+    "policy_history": {
+      "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+      "history_loaded": true,
+      "history_reason": "ok",
+      "include_experimental": false,
+      "selected_count": 0,
+      "genes": []
+    },
+    "historical_repo_traces": {
+      "out_root": "/workspace/mumpixDB/benchmarks/repo-learning/out",
+      "selected_count": 0,
+      "genes": [],
+      "reason": "no_matching_verified_repo_traces"
+    },
+    "include_experimental": false,
+    "selected_count": 0,
+    "genes": [],
+    "gene_pack": null
+  },
+  "long_horizon": {
+    "provider": "llama-server",
+    "thinking_enabled": true,
+    "loop_agents": [
+      "generator",
+      "reviewer",
+      "sandbox-tester"
+    ],
+    "turn_cap": 6,
+    "turns_used": 6,
+    "cap_status": "turn_cap",
+    "token_usage": {
+      "prompt": 43906,
+      "completion": 2479,
+      "total": 46385
+    },
+    "token_source": "llama-server-completion-sum",
+    "wall_ms": 362508,
+    "passed": false,
+    "changed": true,
+    "files_changed": [
+      "src/bots/strategy.js"
+    ],
+    "diff_stat": "src/bots/strategy.js | 15 ++++++++++++---\n 1 file changed, 12 insertions(+), 3 deletions(-)",
+    "diff_bytes": 1517,
+    "work_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2c-devstral/worktrees/0001-repo-long-horizon-bugfix",
+    "validation_command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+    "test": {
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "code": 1,
+      "timed_out": false,
+      "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=15\n",
+      "stderr_tail": "Agent Arena semantic check failed: score 15 is below minimum 50.\nPer-scenario scores:\nopen-field score=19 banked=13 hazards=0 visited=26\ncorridor score=-9 banked=10 hazards=8 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-7 banked=7 hazards=8 visited=42\nGene candidates: avoid-repeat-hazard-crossings, penalize-low-yield-exploration, prefer-round-trip-value\n"
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4640,
+          "completion": 559,
+          "total": 5199
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=10 banked=17 hazards=5 visited=32\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=2 banked=14 hazards=7 visited=38\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 2,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9557,
+          "completion": 109,
+          "total": 9666
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=16\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 16 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=-14 banked=8 hazards=9 visited=21\nrisky-riches score=9 banked=13 hazards=3 visited=20\nsplit-map score=-3 banked=12 hazards=8 visited=39\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 3,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4898,
+          "completion": 593,
+          "total": 5491
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 7 ++++---\n 1 file changed, 4 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1206
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=19\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 19 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=-14 banked=8 hazards=9 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-3 banked=12 hazards=8 visited=39\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 4,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9862,
+          "completion": 313,
+          "total": 10175
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 7 ++++---\n 1 file changed, 4 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1206
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=19\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 19 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=-14 banked=8 hazards=9 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-3 banked=12 hazards=8 visited=39\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 5,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4945,
+          "completion": 755,
+          "total": 5700
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 15 ++++++++++++---\n 1 file changed, 12 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1517
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=19\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 19 is below minimum 50.\nPer-scenario scores:\nopen-field score=24 banked=18 hazards=1 visited=36\ncorridor score=-14 banked=8 hazards=9 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-3 banked=12 hazards=8 visited=39\nGene candidates: avoid-repeat-hazard-crossings, deposit-before-risky-route, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      },
+      {
+        "turn": 6,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 10004,
+          "completion": 150,
+          "total": 10154
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 15 ++++++++++++---\n 1 file changed, 12 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1517
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=15\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 15 is below minimum 50.\nPer-scenario scores:\nopen-field score=19 banked=13 hazards=0 visited=26\ncorridor score=-9 banked=10 hazards=8 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-7 banked=7 hazards=8 visited=42\nGene candidates: avoid-repeat-hazard-crossings, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      }
+    ],
+    "last_message": "{\n  \"edits\": [\n    {\n      \"path\": \"src/bots/strategy.js\",\n      \"search\": \"      if (view.carry >= 6 || view.turn > view.maxTurns - manhattan(here, view.base) - 2) {\\n        return stepToward(here, view.base);\\n      }\",\n      \"replace\": \"      if (view.carry >= 5 || view.turn > view.maxTurns - manhattan(here, view.base) - 3) {\\n        return stepToward(here, view.base);\\n      }\"\n    }\n  ],\n  \"notes\": \"Lowered deposit threshold from 6 to 5 and adjusted time buffer to deposit earlier, reducing hazard exposure and improving banked value.\"\n}"
+  },
+  "outcome": {
+    "executed": true,
+    "required_passed": false,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2c-devstral/repo-long-horizon-trace.json"
+  },
+  "validation_results": [
+    {
+      "phase": "long-horizon-agent",
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "required": true,
+      "result": {
+        "code": 1,
+        "timed_out": false,
+        "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=15\n",
+        "stderr_tail": "Agent Arena semantic check failed: score 15 is below minimum 50.\nPer-scenario scores:\nopen-field score=19 banked=13 hazards=0 visited=26\ncorridor score=-9 banked=10 hazards=8 visited=21\nrisky-riches score=12 banked=15 hazards=3 visited=24\nsplit-map score=-7 banked=7 hazards=8 visited=42\nGene candidates: avoid-repeat-hazard-crossings, penalize-low-yield-exploration, prefer-round-trip-value\n"
+      }
+    }
+  ]
+}

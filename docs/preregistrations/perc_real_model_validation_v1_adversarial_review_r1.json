@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "reject",
+  "findings": [
+    {
+      "severity": "critical",
+      "code": "TAUTOLOGICAL_EFFICACY_SCORING",
+      "summary": "The sensitivity and specificity gates are guaranteed for every scorable pair.",
+      "details": "A positive pair is scorable only when both calls select their respective oracle-correct option IDs; the compiler requires those IDs to differ, so every scorable positive necessarily registers divergence. A negative pair is scorable only when both calls select the same task's correct ID, so every scorable negative necessarily registers non-divergence. The campaign can therefore test model correctness coverage, but its detector efficacy rates are tautologies and do not discriminate detector behavior. Pre-seal blocker: controls and scoring must permit correct, independently labeled cases in which detector outcomes are not logically fixed by scorable eligibility.",
+      "file_refs": ["scripts/compile-perc-real-data-curriculum.cjs", "scripts/evaluate-perc-real-data-campaign.cjs", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "critical",
+      "code": "UNBOUND_EXCHANGE_SEMANTICS",
+      "summary": "A forged or substituted campaign can receive a positive verdict because archived exchanges are not semantically tied to the curriculum or WAL values.",
+      "details": "The evaluator checks archive hashes and the request model string, but does not reconstruct and compare each request against the bound curriculum, prompt, grammar, sampler, phase, or variant. It also does not verify that archived response content equals the commitment/output stored in the WAL, or recompute the stored commitment/output/input hashes. The completion event records input A's hash even though execution is performed on input B. An attacker can synthesize mutually consistent WAL events and archives containing arbitrary tasks or response bodies and pass evaluation. Pre-seal blocker: independently reconstruct every expected request, bind input A and input B separately, parse archived responses independently, and require exact agreement with WAL commitments, outputs, hashes, and decision identity.",
+      "file_refs": ["scripts/run-perc-real-data-campaign.cjs", "scripts/evaluate-perc-real-data-campaign.cjs", "perc/PreExecutionCommitmentCapture.js", "test_perc_real_data_campaign.js"]
+    },
+    {
+      "severity": "high",
+      "code": "MODEL_IDENTITY_NOT_ATTESTED",
+      "summary": "The protocol accepts a self-declared request model string as evidence of the serving model's identity.",
+      "details": "The evaluator verifies only that request.model equals the bound model_id. It does not verify a response-side deployment identity, server attestation, endpoint provenance, or a cryptographic relationship between the bound model/runtime artifacts and the endpoint that served inference. Receipt files are merely hash-bound; their required content and semantics are not validated. A proxy or different model can claim the expected identifier and earn a positive verdict. Pre-seal blocker: define and independently validate endpoint/deployment attestation and receipt schemas that bind the serving deployment to the frozen model and runtime artifacts.",
+      "file_refs": ["scripts/run-perc-real-data-campaign.cjs", "scripts/evaluate-perc-real-data-campaign.cjs", "docs/preregistrations/perc_real_model_validation_v1_bindings.template.json"]
+    },
+    {
+      "severity": "high",
+      "code": "WAL_REWRITABLE_NO_RUN_ATTESTATION",
+      "summary": "The unkeyed hash chain detects accidental edits but cannot establish that events came from the runner or existed in the claimed order.",
+      "details": "Anyone able to write the output directory can regenerate an entire internally valid WAL and matching archives after the fact. The evaluator does not validate the runner receipt, a no-peek boundary, an external terminal anchor, or a signature over the final event hash. The regression fixture explicitly demonstrates that a hand-constructed WAL and fabricated exchanges can earn perc_feature_locally_demonstrated. Pre-seal blocker: authenticate run provenance and externally bind the initial state and final chain head, then make the evaluator require and verify those attestations.",
+      "file_refs": ["perc/PreExecutionCommitmentCapture.js", "scripts/evaluate-perc-real-data-campaign.cjs", "test_perc_real_data_campaign.js", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "high",
+      "code": "FSYNC_DURABILITY_NOT_FULLY_ENFORCED",
+      "summary": "The claimed durable fsync-before-action property is not independently established and has short-write and directory-durability gaps.",
+      "details": "HashChainWal.append ignores fs.writeSync's returned byte count, so a short write can be fsynced and the action can begin even though the complete commitment record was not written. Creation of the WAL is not followed by an fsync of its containing directory, leaving crash durability of the directory entry unspecified. Post-run evaluation can infer sequence only; it cannot prove that fsync completed before the action. The test observes a monkey-patched fsync call but does not test short writes, crash durability, or independent ordering evidence. Pre-seal blocker: implement checked/looped writes, durable file creation including directory synchronization where required, and an independently verifiable execution boundary or narrow the durability claim.",
+      "file_refs": ["perc/PreExecutionCommitmentCapture.js", "test_perc_commitment_capture.js", "scripts/evaluate-perc-real-data-campaign.cjs"]
+    },
+    {
+      "severity": "high",
+      "code": "FROZEN_PROTOCOL_FIELDS_NOT_VALIDATED",
+      "summary": "Sealed bindings can alter thresholds and important execution fields without rejection.",
+      "details": "loadBindings verifies hashes for selected artifacts but does not require threshold values to equal the preregistered values or validate sampler, timeout, base URL, output location, and receipt schemas against a frozen binding contract. The compiler, preregistration, bindings template, static verification, and tests are absent from the runtime artifact-verification set despite the preregistration claiming the compiler, bindings, and seal are frozen. A newly sealed binding can lower gates or change operational parameters and still be evaluated. Pre-seal blocker: validate the complete bindings schema with exact frozen constants and bind every claimed protocol artifact.",
+      "file_refs": ["scripts/run-perc-real-data-campaign.cjs", "scripts/evaluate-perc-real-data-campaign.cjs", "docs/preregistrations/perc_real_model_validation_v1.md", "docs/preregistrations/perc_real_model_validation_v1_bindings.template.json", "docs/preregistrations/generated/perc_real_model_validation_v1/static-verification.json"]
+    },
+    {
+      "severity": "medium",
+      "code": "SOURCE_TYPE_REPORTING_BLURRED",
+      "summary": "The final claim and aggregate rates blur benchmark and historical operational-trace data.",
+      "details": "Rows and per-stratum metrics preserve labels, but the evaluator emits aggregate sensitivity/specificity and a single 'real-data campaign' claim without a benchmark-versus-operational source-type summary or independent source-type verdicts. The operational inputs are checked-in completed repository-learning traces, not live production user traffic; the benchmark inputs are historical LongMemEval oracle projections. Pre-seal remediation: report benchmark and operational aggregates separately and describe the latter consistently as historical operational repository traces.",
+      "file_refs": ["docs/preregistrations/perc_real_model_validation_v1.md", "docs/preregistrations/generated/perc_real_model_validation_v1/curriculum.json", "scripts/evaluate-perc-real-data-campaign.cjs"]
+    }
+  ],
+  "limitations": [
+    "Inspection was restricted to the review packet's listed artifacts and their direct local imports, as requested.",
+    "No campaign outputs or live model exchanges exist, so this review assesses pre-seal design and implementation only.",
+    "The underlying LongMemEval corpus and repository-learning trace files were not inspected because they were not listed artifacts or directly imported local modules."
+  ],
+  "claim_boundary_accepted": false,
+  "seal_ready": false
+}

@@ -1,0 +1,621 @@
+{
+  "generated_at": "2026-06-21T06:11:15.077Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqnduhi9-79e26ffd6dafda10",
+    "created_at": "2026-06-21T06:05:30.273Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2b-devstral",
+    "task_instances": [
+      "repo-long-horizon-maintenance"
+    ],
+    "config": {
+      "harness": "repo-learning-long-horizon",
+      "goal_type": "maintenance",
+      "provider": "llama-server",
+      "thinking_enabled": true,
+      "loop_agents": [
+        "generator",
+        "reviewer",
+        "sandbox-tester"
+      ],
+      "gene_selection": {
+        "selected_count": 0,
+        "include_experimental": false,
+        "historical_repo_genes": 0,
+        "policy_genes": 0
+      }
+    },
+    "run_config": {
+      "repo_path": "/workspace/agent-arena",
+      "validation_count": 2,
+      "turn_cap": 6,
+      "timeout_ms": 1200000
+    },
+    "payload_sha256": "95ee0f3f4d9bb80d77316a9c588631b02953b38203048474bdb6f0516270c920",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "oJK55QPweFcRBzXBO5QhFDhTl6cOjcZ0kWvrLMyuFzjyYNkgdMYqZ9gu+7qQnl05xPZxRi7IUOY3/gZZOkdMhcWkd9/Dg+8ZNJRnSA5i2pVNnNjh9lvYITvPG/s9Fr+oWWaONf75oz3bZ/oCsK7jXzSf+XAR3043pVPVb0EH2GXa6RvLhDQlViYWFsWoIRW45CRYYjtehzo+LKFuKcpJvA9yf3aqfLhanS2FEGrsWCG4LzM7bXm/AmdR7hL65BFzXsHsmz+Hua1Y7FrDxbbSO1nHK5BviY/JAN1ZkU1eteuubLW+N1XqytaHZa3EIkPThgRCIIOu+QzXiuWn2AbDlBwNJQXTZ8t7gyw0BP+wffiz6KL7kzaJCrNYVa0tS+Lqsm9kFpso7u0ZvEe1lGYUS6W8OrDT/IK5AX9gjuX/iC2ezG3hRpiurSPnvQ8crDlBtOwdsxODjOypL1wbmxwm1DPmfa0FXVPpekmcbdbrmbmQNDxVyTC2b41iuAzaeIJQXVZTm8aDCRqN/PrUWV3lcMztO94/V5v8R02YfPlJk/Z7VZKexmqsj+SNQIMzfq/7eDldY0XUOlgnDyXFNKz9DtOA7QHIQpNr9+qU7kOJJ/3IhloY25j3lh2rzaPTqkxTBPBFGDoIOsYKiSLH6s3i8UMoNxuGcvzouM2jZcMxTqFeHMxtadp1Feo3ykocINA+aR0lohIZbzXmRPqhqfrjiLHarMyjRrZK1gTM10G/WhlLgon/A/XDwiQaUrBHG2QRIJs9/e4pe/nE5eJP+AJhIiCMrQfQLsLrS3H55dx/1nkVFOAKMkSkHniP3mWoEz56lecW5vfyws9hiWIk9OsMKKpCp+BGOt1k3nGfsTpfHvOx/jBt8EU15hkllG/9/FRgiMDfcNXGNdUVC+flwUiJA2Xp+PbOMMwmh4R6ijan+9rmnANTo5IjMnCA4Fhm6cq/E1SmscFYNKpC2WYt2i8dfZ2PzOgTXOTX9UVnD43wLG8nhOhc/oqnkqG7NhKOqqbcr1c0OLXBsgllOsHq7rGNyp4ioImKSciA4BNrzV/lNei8TE2sNsrPGKmZcYRNc10lXLt5motKe+p0Qppdp3SRqEHTDMIiVaNfCPCcNKtYhhbnUHLrFb/iai7tdD06J5urR7XGlCYBFe9QXPYRQlBfs5AhpTcE92a9F/2p54HZQ4vPUl7Nc+bGZbGADu7p3cGU7sb0UQY30K0IjII9jQsm30eYyTWeb7AmIUHwzELg7/5a8XArlwohxn4ZtGg1vYEAoaV5BLEXCfW37f80i0WlMj1Fz/QBMSSabFmRnXKO5fhDWCKvbUcg3kDc3cd5nszSyqyhhE/1L0ZJk5B+mDejOLSmxQ8Z/9qi2RzH/geMhhpUEu3yLmU41dfGE0oyQ+snJqswn3JVQ/JvPB9bxV/kx4ORj6UoU4scwsiUkGIfG8/jLPgda7Iv0s+TkHdfH5nnDiH0l4lBqkR/k/vLlrVFptu/6lT1dC9CkDt8+tsIfjdT/x4ljFRCpqe2+yxBfHORKFTWOimQq7k507V1dxS9kVOmPrDFapzWxNYovPUeSIGkxSz57xCgS+KotJOY39eHie370kFsvAUs6S5sGrUmT3fVzt3yoTw3rHjbRRzxc8cnUZLJ2HwroAITbGuirerDnQ+DuECuvxhySbzSgJa3RkVdIT2ZdvevHuwl7IbAy8HqVT0C20edHz6PC4EbjcUGn8pLMnLSP11h+EneDRkV7g==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/agent-arena",
+    "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+    "files_scanned": 11,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "agent-arena",
+      "private": true,
+      "scripts": {
+        "score": "node src/evaluate.js",
+        "test": "node test/arena.test.js",
+        "ci": "npm test && npm run score -- --json"
+      },
+      "dependencies": [],
+      "devDependencies": []
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ]
+  },
+  "goal_plan": {
+    "goal": "Improve score above 49 without weakening arena rules or semantic checks. Prefer editing src/bots/strategy.js and preserving npm test plus agent-arena-score validation.",
+    "goal_type": "maintenance",
+    "hypotheses": [
+      "Inspect entrypoints and existing conventions before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "README.md",
+      "package.json"
+    ],
+    "validation_commands": [
+      {
+        "phase": "test",
+        "command": "npm test",
+        "required": true
+      },
+      {
+        "phase": "semantic",
+        "semantic_check_id": "agent-arena-score",
+        "description": "Agent Arena deterministic score contract",
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "candidate_agent_count": 6,
+    "kv_pool": {
+      "model_id": "Devstral-Small-24B",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 6,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "gene_selection": {
+    "policy_history": {
+      "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+      "history_loaded": true,
+      "history_reason": "ok",
+      "include_experimental": false,
+      "selected_count": 0,
+      "genes": []
+    },
+    "historical_repo_traces": {
+      "out_root": "/workspace/mumpixDB/benchmarks/repo-learning/out",
+      "selected_count": 0,
+      "genes": [],
+      "reason": "no_matching_verified_repo_traces"
+    },
+    "include_experimental": false,
+    "selected_count": 0,
+    "genes": [],
+    "gene_pack": null
+  },
+  "long_horizon": {
+    "provider": "llama-server",
+    "thinking_enabled": true,
+    "loop_agents": [
+      "generator",
+      "reviewer",
+      "sandbox-tester"
+    ],
+    "turn_cap": 6,
+    "turns_used": 6,
+    "cap_status": "turn_cap",
+    "token_usage": {
+      "prompt": 43017,
+      "completion": 2254,
+      "total": 45271
+    },
+    "token_source": "llama-server-completion-sum",
+    "wall_ms": 342770,
+    "passed": false,
+    "changed": true,
+    "files_changed": [
+      "src/bots/strategy.js"
+    ],
+    "diff_stat": "src/bots/strategy.js | 12 +++++++++---\n 1 file changed, 9 insertions(+), 3 deletions(-)",
+    "diff_bytes": 1469,
+    "work_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2b-devstral/worktrees/0001-repo-long-horizon-maintenance",
+    "validation_command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+    "test": {
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "code": 1,
+      "timed_out": false,
+      "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=17\n",
+      "stderr_tail": "Agent Arena semantic check failed: score 17 is below minimum 50.\n"
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4630,
+          "completion": 537,
+          "total": 5167
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\n"
+      },
+      {
+        "turn": 2,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9422,
+          "completion": 112,
+          "total": 9534
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=16\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 16 is below minimum 50.\n"
+      },
+      {
+        "turn": 3,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4774,
+          "completion": 605,
+          "total": 5379
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 7 ++++---\n 1 file changed, 4 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1216
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=16\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 16 is below minimum 50.\n"
+      },
+      {
+        "turn": 4,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9619,
+          "completion": 114,
+          "total": 9733
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 7 ++++---\n 1 file changed, 4 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1216
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=12\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 12 is below minimum 50.\n"
+      },
+      {
+        "turn": 5,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4826,
+          "completion": 740,
+          "total": 5566
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 12 +++++++++---\n 1 file changed, 9 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1469
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=12\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 12 is below minimum 50.\n"
+      },
+      {
+        "turn": 6,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9746,
+          "completion": 146,
+          "total": 9892
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 12 +++++++++---\n 1 file changed, 9 insertions(+), 3 deletions(-)",
+          "diff_bytes": 1469
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=17\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 17 is below minimum 50.\n"
+      }
+    ],
+    "last_message": "{\n  \"edits\": [\n    {\n      \"path\": \"src/bots/strategy.js\",\n      \"search\": \"      if (view.carry >= 5 || view.turn > view.maxTurns - manhattan(here, view.base) - 3) {\\n        return stepToward(here, view.base);\\n      }\",\n      \"replace\": \"      if (view.carry >= 6 || view.turn > view.maxTurns - manhattan(here, view.base) - 4) {\\n        return stepToward(here, view.base);\\n      }\"\n    }\n  ],\n  \"notes\": \"Increased deposit threshold from 5 to 6 and adjusted return timing to improve resource management and reduce hazard exposure.\"\n}"
+  },
+  "outcome": {
+    "executed": true,
+    "required_passed": false,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2b-devstral/repo-long-horizon-trace.json"
+  },
+  "validation_results": [
+    {
+      "phase": "long-horizon-agent",
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "required": true,
+      "result": {
+        "code": 1,
+        "timed_out": false,
+        "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=17\n",
+        "stderr_tail": "Agent Arena semantic check failed: score 17 is below minimum 50.\n"
+      }
+    }
+  ]
+}

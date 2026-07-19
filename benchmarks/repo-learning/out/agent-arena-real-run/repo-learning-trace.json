@@ -1,0 +1,371 @@
+{
+  "generated_at": "2026-06-21T05:52:29.195Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqnddqt4-eef32bc1360e48a9",
+    "created_at": "2026-06-21T05:52:29.176Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-real-run",
+    "task_instances": [
+      "repo-goal:maintenance"
+    ],
+    "config": {
+      "harness": "repo-learning",
+      "goal_type": "maintenance",
+      "execute": true,
+      "collapse_replay": true
+    },
+    "run_config": {
+      "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+      "validation_count": 2,
+      "collapse_count": 0,
+      "collapsed_graph_id": "repo-maintenance-v1",
+      "kv_total_slots": 16,
+      "kv_max_agents": 16,
+      "effective_agent_count": 6
+    },
+    "payload_sha256": "fe51d28efb2d6d82e31f09c8f28f83d5cb1bfdfac24b29fc618f321193f08b0b",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "P9w7uy8W5ZlnMC+xZbB1hhwKMteIO8CZYfQiKuI++XCAHu3D3kRUfcKvf64uFngcMyU6MsYaunA6Mm1IDeMYVRQz8lyn8qOhwww6xBjIb08hpzJPxSZ2uH9oOCoNVXTSfobJGoM1+JN6LHvPNChIDfqs5jfdilZNpPz3ehQv1pHQP5+XqGMBw8v1yaen0C2Y/DJ0mZY4hZ7tLt+6hFuUQO/OEnBOSwGTzLCOKtS9upHuRdCbB+wgHhQnkn79om7Bd2tuZlz0FBZla53TULy1dmi5AcLaaQj1Kvme8U6t19lVNnV3r63Ge/LHcyeH8sliNaHiCZLLj67wCiE1LOykP5EID9vTixM6qwVi6jsUccIZ364W3MyqzoBVzwaZqBclpXTh6EbeO50k0GzHtaaDdyQtXoBDXPjyxvPpO0k/tCsnzTFzDm2R9dsFC5XcEMvOeUTtBYXAs1IHvNUtSEA3UEwVRuq96uo65742U2CsKdOtUhjs+NC3B0vlgQBjugtymwx2KBgIjGIlAf8RN4iXTkbD4BrkIup1x2W7mg8BP/9Dqc7vxbZacYzssB9nQlkXHOEzCXad2Y8OAXDAbanirqVioG70Kz4mYoqwJOqrRpRSMkcHvY/Ov9W70w7INyhaYABx7n2bsLgAP7+avQr8IsIt+Kt0lWy4QOg5u+CIodxgHLZxmlLkHCsREtQhPnNWVDaaYxEcj4DP+TAsKP1JW+jyRggypWg7EsOBJXEjpb2FQZhnQZp3sFIyznI7mcrzK9sq9muxvZ6kQBEMNSxNbkDAu02u0O0KhYgIZW/8pzynOT1H74zFMNOMxwESRGk9ij7gr/A/3nhfyKib590yFmoImDOvNtAu1vc1ValSYE2isL4ru/irRgyh159w/noG/xssfXFfNSZ4QJt9N2HZ1Lh7AhyQiwJ8tx+YK2YuY9Rh6qjnoOGqfyJMmXox2DOEJO46nMMS8/hFMyV0aB2k6CPHvrRzgr5kiIWMuc76LhpdbL2MQ8BIjxZ1T7OkDl72JkylEWgghQiHqcf+hDmIUPyjJXAut6p3z747AEWYvePj03+QsoBRI+5PizNvJwJVfmOnSbCe4e7Ns1r47jmkCyKqOCLa52WRzu0C7sWRYD/Brnegw8XOq0KrYAFNQY8c0s9dhUcE89FTMJObxG2LILvc+6ANVFG5+xUr1BAIj53JBrvgtayBC0JGHQVzILJzd3oYav9oMcSbttjQlrClI3M0+OpKMQ/UB8ZgLZT2Dscjnebrn3MGTgRQnybSgc+9VD4NhmpI5yvxslRMLoddbim6UfUU/2M2iZ9dZVyq5O35lzdjBGIr6gpkdJjEypMHk0rQjCSmHMXDqY2dG0wzPFSoplUyD4mBs9CKZxenZK+uhRLm55hfIpf2A45SUv/ZzKJ4YBXQq+TQ5Sk6mJnmiLE+e/a3im+W8oqg6WiDLR65QOg9pa4+U/LAuOWdR69CwBp3d4zgVd+iLuQiZdlj+PEVDZO9e49wYRUz3gH13GeXBVYxoHQ+WcHCTUXa7yDfmrj+3c3u63CyOT52dI4DII2YvJeuNVPPikSHHitY0I7CJFA64Q72+Flzp0XnLugYvVXyKHWz8yP3p7VlqJd5GZEp+KLpzA0Oi1kkC4As62Ja6fA2rCTMjON3yZyn+9Oq2eEVtG6mZPEFqCwiJnjk1a/7h2tZRck7P1BNxkMYBgDFtFOZozcTI/E8h0URTYrUyT1WMaD1TQwg6AEb9TTtbg==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/agent-arena",
+    "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+    "files_scanned": 11,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "agent-arena",
+      "private": true,
+      "scripts": {
+        "score": "node src/evaluate.js",
+        "test": "node test/arena.test.js",
+        "ci": "npm test && npm run score -- --json"
+      },
+      "dependencies": [],
+      "devDependencies": []
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ]
+  },
+  "goal_plan": {
+    "goal": "improve the strategy bot score over repeated sessions",
+    "goal_type": "maintenance",
+    "hypotheses": [
+      "Inspect entrypoints and existing conventions before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "README.md",
+      "package.json"
+    ],
+    "validation_commands": [
+      {
+        "phase": "test",
+        "command": "npm test",
+        "required": true
+      },
+      {
+        "phase": "semantic",
+        "semantic_check_id": "agent-arena-score",
+        "description": "Agent Arena deterministic score contract",
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "candidate_agent_count": 6,
+    "kv_pool": {
+      "model_id": "AgentArena",
+      "total_slots": 16,
+      "max_agents": 16,
+      "available_slots": 16,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 6,
+        "kv_slot_ram_gb": 1,
+        "usable_for_slots_gb": 34,
+        "recommended_slots": 16,
+        "recommended_max_agents": 16,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-11",
+          "index": 11,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-12",
+          "index": 12,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-13",
+          "index": 13,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-14",
+          "index": 14,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-15",
+          "index": 15,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 6,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "collapse_replay": {
+    "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+    "history_loaded": true,
+    "history_reason": "ok",
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "eligible_policy_count": 0,
+    "collapse_count": 0,
+    "collapses": [],
+    "skipped_policy_count": 2,
+    "note": "no eligible promoted policies; full graph remains required"
+  },
+  "validation_results": [
+    {
+      "phase": "test",
+      "command": "npm test",
+      "required": true,
+      "result": {
+        "command": "npm test",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 104,
+        "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=49\n",
+        "stderr_tail": ""
+      }
+    },
+    {
+      "phase": "semantic",
+      "semantic_check_id": "agent-arena-score",
+      "description": "Agent Arena deterministic score contract",
+      "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "required": true,
+      "result": {
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 124,
+        "stdout_tail": "Agent Arena semantic check passed. score=49 genes=avoid-repeat-hazard-crossings,deposit-before-risky-route,penalize-low-yield-exploration,prefer-round-trip-value\n",
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "outcome": {
+    "executed": true,
+    "required_passed": true,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-real-run/repo-learning-trace.json"
+  }
+}

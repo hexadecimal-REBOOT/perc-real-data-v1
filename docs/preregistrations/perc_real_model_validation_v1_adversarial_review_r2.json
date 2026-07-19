@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "reject",
+  "findings": [
+    {
+      "severity": "high",
+      "code": "MODEL_IDENTITY_REMAINS_SELF_ATTESTED",
+      "summary": "A substituted model or proxy can still earn a positive efficacy verdict.",
+      "details": "The deployment receipt is signed by the same local operator who runs the campaign. The runner checks a PID, command-line hash, artifact bytes, and a self-declared /v1/models identifier, but establishes no cryptographic or otherwise independently verifiable relationship between that process, the bound model artifact, and the endpoint responses. Merely including the executable path in the process command is accepted. Archived completion responses are not required to carry or match any response-side model identity. A proxy or substituted model can therefore advertise the bound identifier while serving all exchanges. This leaves the immutable R1 MODEL_IDENTITY_NOT_ATTESTED blocker materially unresolved and permits forged model identity to support a positive verdict.",
+      "file_refs": ["perc/ProtocolContract.js", "scripts/run-perc-real-data-campaign.cjs", "scripts/evaluate-perc-real-data-campaign.cjs", "docs/preregistrations/perc_real_model_validation_v1.md", "docs/preregistrations/perc_real_model_validation_v1_remediation_r1.md"]
+    },
+    {
+      "severity": "high",
+      "code": "LOCAL_WAL_FORGERY_CAN_EARN_DEMONSTRATED_VERDICT",
+      "summary": "The evidence can be synthesized locally without executing the bound runner or observing fsync-before-action ordering.",
+      "details": "The operator controls the signing key and can construct a valid WAL, reconstructed request archives, fabricated response envelopes with positive token-usage fields, seal-consistent metadata, and a signed runner receipt. RFC 3161 anchors then establish only when those synthesized bytes existed, not how they were produced. The evaluator verifies internal consistency but has no independent execution witness distinguishing such construction from actual runner callbacks or model inference. The campaign regression fixture demonstrates the same construction path: it hand-builds exchanges and WAL events and earns perc_feature_locally_demonstrated. Fixture-only anchor acceptance does not cure the production issue because a local operator can timestamp equivalently synthesized production artifacts. Consequently the positive claim that PERC recorded commitments before action callbacks rests on locally forgeable assertions, leaving the immutable R1 WAL_REWRITABLE_NO_RUN_ATTESTATION blocker unresolved.",
+      "file_refs": ["scripts/evaluate-perc-real-data-campaign.cjs", "scripts/run-perc-real-data-campaign.cjs", "scripts/create-perc-rfc3161-anchor.cjs", "scripts/verify-perc-rfc3161-anchor.cjs", "test_perc_real_data_campaign.js", "docs/preregistrations/perc_real_model_validation_v1.md", "docs/preregistrations/perc_real_model_validation_v1_remediation_r1.md"]
+    },
+    {
+      "severity": "medium",
+      "code": "OPERATIONAL_POSITIVE_CONTROL_REUSES_SINGLE_COUNTERPART",
+      "summary": "Operational context-swap controls have substantially less independent diversity than their trial count suggests.",
+      "details": "For every positive operational row, the compiler selects the first opposite-outcome trace across multiple trials rather than pairing distinct counterparts. The campaign still contains 20 operational rows, but its positive operational interventions repeatedly share one of at most two execution-side traces. This limits the operational-stratum evidence and should be disclosed or remediated before interpreting its per-stratum rates.",
+      "file_refs": ["scripts/compile-perc-real-data-curriculum.cjs", "docs/preregistrations/generated/perc_real_model_validation_v1/curriculum.json", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    }
+  ],
+  "limitations": [
+    "Review was restricted to artifacts permitted by the review packet and their direct local imports.",
+    "No campaign outputs or live model exchanges exist; this is a pre-seal implementation review and does not assess feature efficacy.",
+    "The static verifier completed successfully. Runtime regression tests could not execute in the read-only sandbox because their temporary-directory creation failed with EPERM; their source was inspected instead.",
+    "The fsync implementation now uses checked write loops, file fsync, and first-creation directory fsync, but a completed WAL cannot independently establish that those calls historically occurred before an action."
+  ],
+  "claim_boundary_accepted": false,
+  "seal_ready": false
+}

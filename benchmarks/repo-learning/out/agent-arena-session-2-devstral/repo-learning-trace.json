@@ -1,0 +1,714 @@
+{
+  "generated_at": "2026-06-21T06:03:10.761Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqndlohp-c20be0db4d648d92",
+    "created_at": "2026-06-21T05:58:39.421Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral",
+    "task_instances": [
+      "repo-long-horizon-maintenance"
+    ],
+    "config": {
+      "harness": "repo-learning-long-horizon",
+      "goal_type": "maintenance",
+      "provider": "llama-server",
+      "thinking_enabled": true,
+      "loop_agents": [
+        "generator",
+        "reviewer",
+        "sandbox-tester"
+      ],
+      "gene_selection": {
+        "selected_count": 1,
+        "include_experimental": true,
+        "historical_repo_genes": 0,
+        "policy_genes": 1
+      }
+    },
+    "run_config": {
+      "repo_path": "/workspace/agent-arena",
+      "validation_count": 2,
+      "turn_cap": 6,
+      "timeout_ms": 1200000
+    },
+    "payload_sha256": "69f39d994b5cc1a2bab90de7878f7b7f40be4840e3f8b368269e3abe8d7308fc",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "zwFRMfCHPs6GVOg3AtGl6pNQ3OVMCp6tRK7XhJgb+xgLM9mGRwRpLg5OQELGmeNln25PXrn9ooUgIwBauYx/cnSmKP/KicVTUxdABECSIRalZW+9fnI/gmXHr8AhVup0RMa53VLCQfeu8vjzqBJ31b1fLEhOiGIGJIfPMXVZ5p11thTyeZLWS9U6caeLU3kPAVbFgY3dt9Pdjct+KErhXVQYzRNSdjkai14euOeUdGRKySNNNlsYfEoJENiwdxpvurETAMZatmZozBqNZAS0oR99ATdhV6Mjsl0A10C5GPCIaGlPW5aOv5VfzkMIZJkorlZVytuhn7Pc/hBW4Y2TZoThXat77ShS/EF035BLKb3YurHXFhTFOgLSGBU2rA6OGX2mnYlrX/w3EzP+oHUG5NvsFNzMY1zkLgF1RUfM8wu076TBslLXEvrqt9imXZqSEwqUTIHlas4zcmSBbWNBwyId1HhT1gw008s0l0a+7vzEI0gtoksmonew2/GZ+njrnoaxyLyNrJAkHxexNyq4aE0ELDOxNJlfstylOL25uqwGZk4h9U5DPiJL+3enfOdIWfKc6gpwnDBUCfBlpFgHP29w+mrqJWkj5fDkOENFrbKy1bqyAgJymdGZ+GTIcZ9NJAQR6znoP7nepDE212Op84i2OtGBpR/BLfirYKSxy9wMrqUxmEo7hT1nb22RNetloJvjApj3UvEjpHGcIz6ARYcLq/xVkV9tylMFTvVif2HweW1CEfBpccc7skv1d+3by8swT7X8Jp6anluOoDCYq/pcEbOrC6g75T+sQ9NH601LtHyV735CWLlBvtGYu1OI9oo+4kS81ulNSmU7Zszwg7vSvu34KzE+CXX5RgRkx5w4p5wxu1Le3K/ZgpYhsjlszGFOWS1TExC8Vp4cMg7hfc+ukyYexUZ8E99BzlpY8VqF5VW8G+3OuW84m31OqAfZHlARiFRKULYl8eD8Ay235wUmZpzaNCDRHECLucJT1nRWEMQq67ZK42hGnjXriBvqZmBtznp4xxnm8VL/BMRHqgBfkvRtdJ9mYWTMQ8vNszjSbttCNeiFnj7Wf5kjDwvccVIErITqHTfr9lJ4KsXj21g9GxGljnfz2/9k05DdHN1rKQyO5jGInGUHdZ1X9B4RYpiGF7yL8m1B1126y0nUbb3/uNUe1FI1FkyCTxlvHslzsSJvACy2sF7teX4tQx+yE4I2lxBTQ614e9+6T8uv82aRwLKpjVEX7we9F8CRfWX5yq+y/O5Hrz65x6562uh7J0QBKSKVvx40ry7LmGgRis7lOKqPfxlDKxuxIvwIlj3kVAsovzjHf7baiGqbaZEs2t8EsnXzE6ZUSii/EZrHgIkzv7eyRF8D9qbiHXkOuFcGmmPvbuN1/KXELu4f2/UZsL2iOUduHLOLRJdGXhNicmCz19IQG2GfuinBwRlSxDrqt61ajoS9wcFEBhw0Bd3e+khDYPzKJx4xuzhwjjjBhpyIA1IjfAzKKb39yXNuTVCGrLN72RP3yFjnMhzjw/Ixd0OFzIcIGEsNzXpFHEKHCwxcbFyvrJF+xMmsPzKMuRf7kxQx7s6La39XoZICwmzqj29E0d7380xrQMH3UPGrWTuHDZgldiPEdBhS/f5sO9WNzszye0a4lQgJJd4KRcT2YJ+zlWWuK4WpUBQsBavrA1/lokptGLRiXc3+ld3VHlY30UvYm4NVCPEHsP3f0Vh+XXlYcgKf/BpWQcHOKQIFSQ==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/agent-arena",
+    "repo_hash": "1e3218dcede48a89c00076cd7ad24149a1239f8cb8f6b564c4ad1382c7fdef4b",
+    "files_scanned": 11,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "agent-arena",
+      "private": true,
+      "scripts": {
+        "score": "node src/evaluate.js",
+        "test": "node test/arena.test.js",
+        "ci": "npm test && npm run score -- --json"
+      },
+      "dependencies": [],
+      "devDependencies": []
+    },
+    "ci_files": [],
+    "project_roots": [
+      ""
+    ],
+    "entrypoints": [],
+    "notable_files": [
+      "README.md",
+      "package.json"
+    ]
+  },
+  "goal_plan": {
+    "goal": "Improve score above 49 without weakening arena rules or semantic checks. Prefer editing src/bots/strategy.js and preserving npm test plus agent-arena-score validation.",
+    "goal_type": "maintenance",
+    "hypotheses": [
+      "Inspect entrypoints and existing conventions before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [
+      "README.md",
+      "package.json"
+    ],
+    "validation_commands": [
+      {
+        "phase": "test",
+        "command": "npm test",
+        "required": true
+      },
+      {
+        "phase": "semantic",
+        "semantic_check_id": "agent-arena-score",
+        "description": "Agent Arena deterministic score contract",
+        "command": "node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+        "required": true
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "candidate_agent_count": 6,
+    "kv_pool": {
+      "model_id": "Devstral-Small-24B",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 6,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "gene_selection": {
+    "policy_history": {
+      "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+      "history_loaded": true,
+      "history_reason": "ok",
+      "include_experimental": true,
+      "selected_count": 1,
+      "genes": [
+        {
+          "gene_id": "953d9ea472af642b",
+          "trigger_signature": {
+            "family_id": "range-inclusive-boundary",
+            "sector_id": "validation/range-boundary",
+            "policy_identity": "range-inclusive-boundary:make-upper-bound-inclusive>clamp-to-upper-bound>preserve-lower-bound>keep-api-shape:validation/range-boundary:compressed:minimal",
+            "status": "near_break_even_experimental"
+          },
+          "fix_shape": [
+            "make-upper-bound-inclusive",
+            "clamp-to-upper-bound",
+            "preserve-lower-bound",
+            "keep-api-shape"
+          ],
+          "gene_format": "compressed",
+          "sequence_confidence": 0.5,
+          "trigger_confidence": 0.5,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "policy_hint",
+                "args": {
+                  "value": "Experimental reusable policy range-inclusive-boundary: make-upper-bound-inclusive -> clamp-to-upper-bound -> preserve-lower-bound -> keep-api-shape"
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "range-inclusive-boundary:make-upper-bound-inclusive>clamp-to-upper-bound>preserve-lower-bound>keep-api-shape:validation/range-boundary:compressed:minimal",
+            "status": "near_break_even_experimental",
+            "prompt_mode": "minimal",
+            "evidence": {
+              "comparable_observations": 1,
+              "distinct_sessions": 1,
+              "mean_savings_per_hit": -9,
+              "gates_clean": true,
+              "pass_safe": true,
+              "enough_uses": false,
+              "enough_sessions": false
+            }
+          }
+        }
+      ]
+    },
+    "historical_repo_traces": {
+      "out_root": "/workspace/mumpixDB/benchmarks/repo-learning/out",
+      "selected_count": 0,
+      "genes": [],
+      "reason": "no_matching_verified_repo_traces"
+    },
+    "include_experimental": true,
+    "selected_count": 1,
+    "genes": [
+      {
+        "gene_id": "953d9ea472af642b",
+        "trigger_signature": {
+          "family_id": "range-inclusive-boundary",
+          "sector_id": "validation/range-boundary",
+          "policy_identity": "range-inclusive-boundary:make-upper-bound-inclusive>clamp-to-upper-bound>preserve-lower-bound>keep-api-shape:validation/range-boundary:compressed:minimal",
+          "status": "near_break_even_experimental"
+        },
+        "fix_shape": [
+          "make-upper-bound-inclusive",
+          "clamp-to-upper-bound",
+          "preserve-lower-bound",
+          "keep-api-shape"
+        ],
+        "gene_format": "compressed",
+        "sequence_confidence": 0.5,
+        "trigger_confidence": 0.5,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "policy_hint",
+              "args": {
+                "value": "Experimental reusable policy range-inclusive-boundary: make-upper-bound-inclusive -> clamp-to-upper-bound -> preserve-lower-bound -> keep-api-shape"
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "range-inclusive-boundary:make-upper-bound-inclusive>clamp-to-upper-bound>preserve-lower-bound>keep-api-shape:validation/range-boundary:compressed:minimal",
+          "status": "near_break_even_experimental",
+          "prompt_mode": "minimal",
+          "evidence": {
+            "comparable_observations": 1,
+            "distinct_sessions": 1,
+            "mean_savings_per_hit": -9,
+            "gates_clean": true,
+            "pass_safe": true,
+            "enough_uses": false,
+            "enough_sessions": false
+          }
+        }
+      }
+    ],
+    "gene_pack": {
+      "gene_id": "repo-policy-pack:953d9ea472af642b",
+      "gene_format": "repo-policy-pack",
+      "sequence_count": 1,
+      "statuses": [
+        "near_break_even_experimental"
+      ]
+    }
+  },
+  "long_horizon": {
+    "provider": "llama-server",
+    "thinking_enabled": true,
+    "loop_agents": [
+      "generator",
+      "reviewer",
+      "sandbox-tester"
+    ],
+    "turn_cap": 6,
+    "turns_used": 6,
+    "cap_status": "turn_cap",
+    "token_usage": {
+      "prompt": 45701,
+      "completion": 1182,
+      "total": 46883
+    },
+    "token_source": "llama-server-completion-sum",
+    "wall_ms": 269301,
+    "passed": false,
+    "changed": true,
+    "files_changed": [
+      "src/bots/strategy.js"
+    ],
+    "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+    "diff_bytes": 952,
+    "work_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance",
+    "validation_command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+    "test": {
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "code": 1,
+      "timed_out": false,
+      "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+      "stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 4707,
+          "completion": 565,
+          "total": 5272
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "diff_bytes": 558
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\narena tests passed; baseline score=45\n",
+        "test_stderr_tail": "Agent Arena semantic check failed: score 45 is below minimum 50.\n"
+      },
+      {
+        "turn": 2,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 9576,
+          "completion": 115,
+          "total": 9691
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "test_stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      },
+      {
+        "turn": 3,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 5230,
+          "completion": 108,
+          "total": 5338
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "test_stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      },
+      {
+        "turn": 4,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 10479,
+          "completion": 143,
+          "total": 10622
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "test_stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      },
+      {
+        "turn": 5,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 5230,
+          "completion": 108,
+          "total": 5338
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "test_stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      },
+      {
+        "turn": 6,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [
+              "src/bots/strategy.js"
+            ],
+            "apply_error": null
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 0,
+            "passed": true,
+            "findings": []
+          },
+          "tester": {
+            "code": 1,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 0,
+        "review_findings": [],
+        "test_code": 1,
+        "test_timed_out": false,
+        "applied_edits": [
+          "src/bots/strategy.js"
+        ],
+        "apply_error": null,
+        "token_usage": {
+          "prompt": 10479,
+          "completion": 143,
+          "total": 10622
+        },
+        "patch": {
+          "files_changed": [
+            "src/bots/strategy.js"
+          ],
+          "diff_stat": "src/bots/strategy.js | 4 ++--\n 1 file changed, 2 insertions(+), 2 deletions(-)",
+          "diff_bytes": 952
+        },
+        "test_stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "test_stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      }
+    ],
+    "last_message": "{\n  \"edits\": [\n    {\n      \"path\": \"src/bots/strategy.js\",\n      \"search\": \"      if (view.carry >= 6 || view.turn > view.maxTurns - manhattan(here, view.base) - 4) {\",\n      \"replace\": \"      if (view.carry >= 6 || view.turn > view.maxTurns - manhattan(here, view.base) - 2) {\"\n    }\n  ],\n  \"notes\": \"Reverted the overly aggressive deposit threshold change that caused 'risky-riches' to drop out of weak scenarios. The bot now returns to base sooner when carrying >=6, which should help 'risky-riches' while keeping 'split-map' weak.\"\n}"
+  },
+  "outcome": {
+    "executed": true,
+    "required_passed": false,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/repo-long-horizon-trace.json"
+  },
+  "validation_results": [
+    {
+      "phase": "long-horizon-agent",
+      "command": "npm test && node \"/workspace/mumpixDB/benchmarks/repo-learning/check-agent-arena.js\"",
+      "required": true,
+      "result": {
+        "code": 1,
+        "timed_out": false,
+        "stdout_tail": "\n> agent-arena@0.1.0 test\n> node test/arena.test.js\n\n",
+        "stderr_tail": "node:assert:149\n  throw new AssertionError(obj);\n  ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'corridor',\n    'split-map',\n-   'risky-riches'\n  ]\n\n    at main (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:20:10)\n    at Object.<anonymous> (/workspace/mumpixDB/benchmarks/repo-learning/out/agent-arena-session-2-devstral/worktrees/0001-repo-long-horizon-maintenance/test/arena.test.js:34:1)\n    at Module._compile (node:internal/modules/cjs/loader:1829:14)\n    at Object..js (node:internal/modules/cjs/loader:1969:10)\n    at Module.load (node:internal/modules/cjs/loader:1552:32)\n    at Module._load (node:internal/modules/cjs/loader:1354:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'corridor', 'split-map' ],\n  expected: [ 'split-map', 'risky-riches' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v25.9.0\n"
+      }
+    }
+  ]
+}

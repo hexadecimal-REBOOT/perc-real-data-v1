@@ -1,0 +1,1051 @@
+{
+  "generated_at": "2026-06-21T05:32:59.500Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqnbsebw-5cc00f161005f4b8",
+    "created_at": "2026-06-21T05:07:53.612Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral-repo-genes",
+    "task_instances": [
+      "repo-long-horizon-maintenance"
+    ],
+    "config": {
+      "harness": "repo-learning-long-horizon",
+      "goal_type": "maintenance",
+      "provider": "llama-server",
+      "thinking_enabled": true,
+      "loop_agents": [
+        "generator",
+        "reviewer",
+        "sandbox-tester"
+      ],
+      "gene_selection": {
+        "selected_count": 2,
+        "include_experimental": true,
+        "historical_repo_genes": 2,
+        "policy_genes": 0
+      }
+    },
+    "run_config": {
+      "repo_path": "/workspace/repo",
+      "validation_count": 30,
+      "turn_cap": 8,
+      "timeout_ms": 1800000
+    },
+    "payload_sha256": "c9a4fa467c0d1048e8eaa557292b5ed8f763934190672421082912d7976cd8cb",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "z5vOqaxS2YA+VHSZ3dqsrBWJsNbnnuCwM6yqDvokvyJJqA28Z3c9s3P+Kskf9pOPC3m3XmUqN0OHnNRWATcCZPAtSRVZTR3L/cL9KXfuoNYkO/v3UT2N8lhXeegpoPz0I1auAM+Lnl5E7BRnBnGKFcHTW/Y5zdCrlpF73KuB2EUcCcxUmRfv9lne+bQhPl4tFL4DWg2ihXDHQitiKLIBvaT9/E6yP44W5uVd8AogUd8LRYXJY3ojfg95y2On8tuCqdmZwYrTKh4co8lL6t/NwyQGeN0e7k6o8oYksct3PdLTR2vl7YXXDyhNNTbh4kMMHw4EFsKNFPrzIMuRcJ+KPxyNgKcnV3Eful2+Pad+OwAXqbvJdlNtU27Xas5tQn9e7x2BHn/RdzR7ueWLw+ztXNzZVEApeVj8c/ivs4jRdYhiIX3OX0ldAY/9IJS4ZCAcve71RcWCRrkJcbyqKn6jY84KgRG46N7+/GpaMG2zJxyHizk2B7Cp1V3jjnox7Wr1vnGndgXCPm1yMWJQiAhHRDq+SzbOqffveIS0PGvI3eCcHcEz50YFnWsqQMCLnKpBv3MHhp51CZ8uXRbVYDdoYssoU0u/QmL++BH/IFvjlOBr3FHXKfgpKIiOx8TiAa5SQNRq1J0uyLMSQC2W7vCR4FSbgppe8jXKIccyNQyX9cJfCAzY91FdMqDucUaC262EPlKOE9dOi+eAictrG8XbhgoNXZUw1YgwCqm3AeSWhfuhDOA15xWSMJvhaXOsK+HTKcPRPshuoiaoX8V3JXnrzMmBX2wE/M3Y9bbn8qWzIj1+mROKtuhEF/midA/RWvVnQ/sSxq44zlZT1fXOTzojft0fLxU3tjI9/rPlLNliKisbaadG9v1FcJhNmin4uyyaFzW5BidH4fQIkfPU/WHadEHG0xj1W4HDi49aG1Uy2eTas14tu0xXWq17wZX3CnXvCFMOO60cu5DiE/jP01s/uGOIkbW8vq4x2P/FdBjDm+CgS4mCNulYOFjawOjQO72unr46yZlsoyXjiEH3YaZSb4gmu7h1XWoc13g4D4y3AAVUnRG5zrsAUVuZiJxELZ0XhUNQAiR0MLvF3XGoheUXvK2cilQ38WtFkYqLhCBY5SpcTOnjnRfe9qllXNYxC1PT7MvY1X6Ppu5GG8+LMK0fwNX6Q5OZMLGYrNx1j2jUAhpYe3U7aaOGEgIRDbtHIsslN7LpeAcD/W5kq6ztp3kKKlFc8vNgGUvNrPtQbRWzOcWqvuaWdWVZ0M4qTNlohicte27kmPUAb3vJj1nkftL0HBCy27xkKEgDpLG/gOfXpfIvXPqKglJiFo+SKRfLsBRWAQm3IdCILwe+TAL2vkogfibhLAIGOV48wviMEcVqcwS8XYN29fedwffPJNFZI/5RnjzJavKzonmz/ttq3U3Qx8BH0HdSM+JrgMpu5e515qroKQL2Z/Wwcia3H1XM17RdAMTrXGY+uVExg3px0JXyU8J1sbj5Lobb3AOk6BCL2RP8ye4wm2M2bLBAaM4vBoTA8+VyC+gJAXbCYgJHyl5zfs6HGM6zZm08a0Gl8oqjDsgN0URJx9QYWFCwLOdJomQ7mVMvpPPIdGuAaUKpZm740yUZG19hcOp5a1Jy301vfiymPyjpqfEAElLPSSqjLNBZT9st5adGZ4Fo/Amo88Fm2dlf5gHZ8CBD4t5yRVgXi434M5L9CtGW+LyM+3ol9oY/tVjgXAkBqysuZP05fUFVsQ==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/repo",
+    "repo_hash": "4d93c3e65a3b05f587ebf2774fffc8b498d2c1903f4030f4ae3c486eed5763d0",
+    "files_scanned": 83,
+    "stacks": [
+      "python"
+    ],
+    "package_manager": null,
+    "package": null,
+    "ci_files": [],
+    "project_roots": [
+      "airllm-main",
+      "airllm-main/air_llm"
+    ],
+    "entrypoints": [],
+    "notable_files": []
+  },
+  "goal_plan": {
+    "goal": "improve the entire code base using reusable MumpixDB genes where they fit",
+    "goal_type": "maintenance",
+    "hypotheses": [
+      "Inspect entrypoints and existing conventions before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [],
+    "validation_commands": [
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/__init__.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/__init__.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_baichuan.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_base.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_chatglm.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_internlm.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_llama_mlx.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mistral.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mixtral.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen2.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/auto_model.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/__init__.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/mlx_model_persister.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/model_persister.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/safetensor_model_persister.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/profiler.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/tokenization_baichuan.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/utils.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/inference_example.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/setup.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/__init__.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_automodel.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_compression.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/longer_training.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/modeling_flash_llama.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/rlhf/qlora_dpo.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/scripts/test_cn_dataset_lenghts.py\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/training/qlora.py\"",
+        "required": false
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-maintenance-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 6
+    },
+    "candidate_agent_count": 30,
+    "kv_pool": {
+      "model_id": "Devstral-Small-24B",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 11,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "gene_selection": {
+    "policy_history": {
+      "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+      "history_loaded": true,
+      "history_reason": "ok",
+      "include_experimental": true,
+      "selected_count": 0,
+      "genes": []
+    },
+    "historical_repo_traces": {
+      "out_root": "/workspace/mumpixDB/benchmarks/repo-learning/out",
+      "selected_count": 2,
+      "genes": [
+        {
+          "gene_id": "repo-trace:bench-mqna660z-b36097504630aec6",
+          "trigger_signature": {
+            "family_id": "repo-improvement:airllm-main/air_llm/airllm",
+            "sector_id": "airllm-main/air_llm/airllm",
+            "source_session_id": "bench-mqna660z-b36097504630aec6",
+            "source_trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral/repo-long-horizon-trace.json",
+            "status": "historical_verified_repo_trace"
+          },
+          "fix_shape": [
+            "inspect-sibling-patterns",
+            "make-focused-existing-file-edit",
+            "preserve-validation"
+          ],
+          "gene_format": "repo-historical-trace",
+          "sequence_confidence": 0.75,
+          "trigger_confidence": 0.75,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "historical_repo_hint",
+                "args": {
+                  "value": "Prior verified repo improvement in airllm-main/air_llm/airllm: airllm-main/air_llm/airllm/airllm_qwen2.py (airllm-main/air_llm/airllm/airllm_qwen2.py | 2 ++; 1 file changed, 2 insertions(+)) Goal was: improve the entire code base. Reuse only the local consistency pattern; do not copy edits blindly."
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "repo-improvement:airllm-main/air_llm/airllm:bench-mqna660z-b36097504630aec6",
+            "status": "historical_verified_repo_trace",
+            "prompt_mode": "minimal",
+            "evidence": {
+              "comparable_observations": 1,
+              "distinct_sessions": 1,
+              "mean_savings_per_hit": null,
+              "gates_clean": true,
+              "pass_safe": true,
+              "enough_uses": false,
+              "enough_sessions": false
+            }
+          },
+          "source": {
+            "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral/repo-long-horizon-trace.json",
+            "session_id": "bench-mqna660z-b36097504630aec6",
+            "quantum_verified": true,
+            "goal": "improve the entire code base",
+            "files_changed": [
+              "airllm-main/air_llm/airllm/airllm_qwen2.py"
+            ]
+          }
+        },
+        {
+          "gene_id": "repo-trace:bench-mqn9cpaz-72a5e1fc9da47bc1",
+          "trigger_signature": {
+            "family_id": "repo-improvement:airllm-main/air_llm/airllm",
+            "sector_id": "airllm-main/air_llm/airllm",
+            "source_session_id": "bench-mqn9cpaz-72a5e1fc9da47bc1",
+            "source_trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-long-horizon-devstral/repo-long-horizon-trace.json",
+            "status": "historical_verified_repo_trace"
+          },
+          "fix_shape": [
+            "inspect-sibling-patterns",
+            "make-focused-existing-file-edit",
+            "preserve-validation"
+          ],
+          "gene_format": "repo-historical-trace",
+          "sequence_confidence": 0.75,
+          "trigger_confidence": 0.75,
+          "executable_payload": {
+            "sequence": [
+              {
+                "op": "historical_repo_hint",
+                "args": {
+                  "value": "Prior verified repo improvement in airllm-main/air_llm/airllm: airllm-main/air_llm/airllm/__init__.py (airllm-main/air_llm/airllm/__init__.py | 2 ++; 1 file changed, 2 insertions(+)) Goal was: improve the project. Reuse only the local consistency pattern; do not copy edits blindly."
+                }
+              }
+            ]
+          },
+          "repo_policy": {
+            "policy_identity": "repo-improvement:airllm-main/air_llm/airllm:bench-mqn9cpaz-72a5e1fc9da47bc1",
+            "status": "historical_verified_repo_trace",
+            "prompt_mode": "minimal",
+            "evidence": {
+              "comparable_observations": 1,
+              "distinct_sessions": 1,
+              "mean_savings_per_hit": null,
+              "gates_clean": true,
+              "pass_safe": true,
+              "enough_uses": false,
+              "enough_sessions": false
+            }
+          },
+          "source": {
+            "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-long-horizon-devstral/repo-long-horizon-trace.json",
+            "session_id": "bench-mqn9cpaz-72a5e1fc9da47bc1",
+            "quantum_verified": true,
+            "goal": "improve the project",
+            "files_changed": [
+              "airllm-main/air_llm/airllm/__init__.py"
+            ]
+          }
+        }
+      ],
+      "reason": "ok"
+    },
+    "include_experimental": true,
+    "selected_count": 2,
+    "genes": [
+      {
+        "gene_id": "repo-trace:bench-mqna660z-b36097504630aec6",
+        "trigger_signature": {
+          "family_id": "repo-improvement:airllm-main/air_llm/airllm",
+          "sector_id": "airllm-main/air_llm/airllm",
+          "source_session_id": "bench-mqna660z-b36097504630aec6",
+          "source_trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral/repo-long-horizon-trace.json",
+          "status": "historical_verified_repo_trace"
+        },
+        "fix_shape": [
+          "inspect-sibling-patterns",
+          "make-focused-existing-file-edit",
+          "preserve-validation"
+        ],
+        "gene_format": "repo-historical-trace",
+        "sequence_confidence": 0.75,
+        "trigger_confidence": 0.75,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "historical_repo_hint",
+              "args": {
+                "value": "Prior verified repo improvement in airllm-main/air_llm/airllm: airllm-main/air_llm/airllm/airllm_qwen2.py (airllm-main/air_llm/airllm/airllm_qwen2.py | 2 ++; 1 file changed, 2 insertions(+)) Goal was: improve the entire code base. Reuse only the local consistency pattern; do not copy edits blindly."
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "repo-improvement:airllm-main/air_llm/airllm:bench-mqna660z-b36097504630aec6",
+          "status": "historical_verified_repo_trace",
+          "prompt_mode": "minimal",
+          "evidence": {
+            "comparable_observations": 1,
+            "distinct_sessions": 1,
+            "mean_savings_per_hit": null,
+            "gates_clean": true,
+            "pass_safe": true,
+            "enough_uses": false,
+            "enough_sessions": false
+          }
+        },
+        "source": {
+          "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral/repo-long-horizon-trace.json",
+          "session_id": "bench-mqna660z-b36097504630aec6",
+          "quantum_verified": true,
+          "goal": "improve the entire code base",
+          "files_changed": [
+            "airllm-main/air_llm/airllm/airllm_qwen2.py"
+          ]
+        }
+      },
+      {
+        "gene_id": "repo-trace:bench-mqn9cpaz-72a5e1fc9da47bc1",
+        "trigger_signature": {
+          "family_id": "repo-improvement:airllm-main/air_llm/airllm",
+          "sector_id": "airllm-main/air_llm/airllm",
+          "source_session_id": "bench-mqn9cpaz-72a5e1fc9da47bc1",
+          "source_trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-long-horizon-devstral/repo-long-horizon-trace.json",
+          "status": "historical_verified_repo_trace"
+        },
+        "fix_shape": [
+          "inspect-sibling-patterns",
+          "make-focused-existing-file-edit",
+          "preserve-validation"
+        ],
+        "gene_format": "repo-historical-trace",
+        "sequence_confidence": 0.75,
+        "trigger_confidence": 0.75,
+        "executable_payload": {
+          "sequence": [
+            {
+              "op": "historical_repo_hint",
+              "args": {
+                "value": "Prior verified repo improvement in airllm-main/air_llm/airllm: airllm-main/air_llm/airllm/__init__.py (airllm-main/air_llm/airllm/__init__.py | 2 ++; 1 file changed, 2 insertions(+)) Goal was: improve the project. Reuse only the local consistency pattern; do not copy edits blindly."
+              }
+            }
+          ]
+        },
+        "repo_policy": {
+          "policy_identity": "repo-improvement:airllm-main/air_llm/airllm:bench-mqn9cpaz-72a5e1fc9da47bc1",
+          "status": "historical_verified_repo_trace",
+          "prompt_mode": "minimal",
+          "evidence": {
+            "comparable_observations": 1,
+            "distinct_sessions": 1,
+            "mean_savings_per_hit": null,
+            "gates_clean": true,
+            "pass_safe": true,
+            "enough_uses": false,
+            "enough_sessions": false
+          }
+        },
+        "source": {
+          "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-long-horizon-devstral/repo-long-horizon-trace.json",
+          "session_id": "bench-mqn9cpaz-72a5e1fc9da47bc1",
+          "quantum_verified": true,
+          "goal": "improve the project",
+          "files_changed": [
+            "airllm-main/air_llm/airllm/__init__.py"
+          ]
+        }
+      }
+    ],
+    "gene_pack": {
+      "gene_id": "repo-policy-pack:repo-trace:bench-mqna660z-b36097504630aec6+repo-trace:bench-mqn9cpaz-72a5e1fc9da47bc1",
+      "gene_format": "repo-policy-pack",
+      "sequence_count": 2,
+      "statuses": [
+        "historical_verified_repo_trace"
+      ]
+    }
+  },
+  "long_horizon": {
+    "provider": "llama-server",
+    "thinking_enabled": true,
+    "loop_agents": [
+      "generator",
+      "reviewer",
+      "sandbox-tester"
+    ],
+    "turn_cap": 8,
+    "turns_used": 8,
+    "cap_status": "turn_cap",
+    "token_usage": {
+      "prompt": 197534,
+      "completion": 2844,
+      "total": 200378
+    },
+    "token_source": "llama-server-completion-sum",
+    "wall_ms": 1502078,
+    "passed": false,
+    "changed": false,
+    "files_changed": [],
+    "diff_stat": "",
+    "diff_bytes": 0,
+    "work_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral-repo-genes/worktrees/0001-repo-long-horizon-maintenance",
+    "validation_command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_base.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_chatglm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_internlm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_llama_mlx.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mistral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mixtral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen2.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/auto_model.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/mlx_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/safetensor_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/profiler.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/tokenization_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/utils.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/inference_example.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/setup.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_automodel.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_compression.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/longer_training.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/modeling_flash_llama.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/rlhf/qlora_dpo.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/scripts/test_cn_dataset_lenghts.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/training/qlora.py\"",
+    "test": {
+      "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_base.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_chatglm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_internlm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_llama_mlx.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mistral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mixtral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen2.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/auto_model.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/mlx_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/safetensor_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/profiler.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/tokenization_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/utils.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/inference_example.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/setup.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_automodel.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_compression.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/longer_training.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/modeling_flash_llama.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/rlhf/qlora_dpo.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/scripts/test_cn_dataset_lenghts.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/training/qlora.py\"",
+      "code": 0,
+      "timed_out": false,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    "turns": [
+      {
+        "turn": 1,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24550,
+          "completion": 606,
+          "total": 25156
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 2,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 564,
+          "total": 25276
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 3,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 4,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 5,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 6,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 7,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      },
+      {
+        "turn": 8,
+        "passed": false,
+        "agents": {
+          "generator": {
+            "code": 0,
+            "timed_out": false,
+            "applied_edits": [],
+            "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py"
+          },
+          "reviewer": {
+            "agent": "reviewer",
+            "code": 1,
+            "passed": false,
+            "findings": [
+              "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+              "generator made no real file changes"
+            ]
+          },
+          "tester": {
+            "code": 0,
+            "timed_out": false
+          }
+        },
+        "agent_code": 0,
+        "agent_timed_out": false,
+        "review_code": 1,
+        "review_findings": [
+          "generator edit did not apply: local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+          "generator made no real file changes"
+        ],
+        "test_code": 0,
+        "test_timed_out": false,
+        "applied_edits": [],
+        "apply_error": "local agent search text not found in airllm-main/air_llm/airllm/airllm_qwen2.py",
+        "token_usage": {
+          "prompt": 24712,
+          "completion": 279,
+          "total": 24991
+        },
+        "patch": {
+          "files_changed": [],
+          "diff_stat": "",
+          "diff_bytes": 0
+        },
+        "test_stdout_tail": "",
+        "test_stderr_tail": ""
+      }
+    ],
+    "last_message": "{\n  \"edits\": [\n    {\n      \"path\": \"airllm-main/air_llm/airllm/airllm_qwen2.py\",\n      \"search\": \"class AirLLMQWen2(AirLLMBaseModel):\\n\\n    def __init__(self, *args, **kwargs):\\n\\n        super(AirLLMQWen2, self).__init__(*args, **kwargs)\\n    def get_use_better_transformer(self):\\n        return False\\n    def get_generation_config(self):\\n        return GenerationConfig()\",\n      \"replace\": \"class AirLLMQWen2(AirLLMBaseModel):\\n\\n    def __init__(self, *args, **kwargs):\\n\\n        super(AirLLMQWen2, self).__init__(*args, **kwargs)\\n    def get_use_better_transformer(self):\\n        return False\\n    def get_generation_config(self):\\n        return GenerationConfig()\\n\\n    def get_past_key_values_cache_seq_len(self, past_key_values):\\n        return past_key_values[0][0].shape[1]\"\n    }\n  ],\n  \"notes\": \"Added missing get_past_key_values_cache_seq_len method to AirLLMQWen2 class for consistency with other model classes.\"\n}"
+  },
+  "outcome": {
+    "executed": true,
+    "required_passed": false,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/user-repo-entire-codebase-devstral-repo-genes/repo-long-horizon-trace.json"
+  },
+  "validation_results": [
+    {
+      "phase": "long-horizon-agent",
+      "command": "python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_base.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_chatglm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_internlm.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_llama_mlx.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mistral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_mixtral.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/airllm_qwen2.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/auto_model.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/mlx_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/persist/safetensor_model_persister.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/profiler.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/tokenization_baichuan.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/airllm/utils.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/inference_example.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/setup.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/__init__.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_automodel.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/air_llm/tests/test_compression.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/longer_training.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/anima_100k/modeling_flash_llama.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/rlhf/qlora_dpo.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/scripts/test_cn_dataset_lenghts.py\" && python3 -c \"import ast,pathlib,sys; ast.parse(pathlib.Path(sys.argv[1]).read_text())\" \"airllm-main/training/qlora.py\"",
+      "required": true,
+      "result": {
+        "code": 0,
+        "timed_out": false,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    }
+  ]
+}

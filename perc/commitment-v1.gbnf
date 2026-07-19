@@ -1,0 +1,7 @@
+root ::= "{" ws "\"schema_version\"" ws ":" ws "1" ws "," ws "\"conclusion\"" ws ":" ws string ws "," ws "\"evidence_ids\"" ws ":" ws string-array ws "," ws "\"risk_flags\"" ws ":" ws string-array ws "," ws "\"abstain\"" ws ":" ws boolean ws "}" ws
+string-array ::= "[" ws (string (ws "," ws string)*)? ws "]"
+boolean ::= "true" | "false"
+string ::= "\"" chars "\""
+chars ::= char*
+char ::= [^"\\\x00-\x1f] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F])
+ws ::= [ \t\n\r]*

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1_independent_replication",
+  "status": "unsealed_public_template",
+  "original_principal_github_owner": "hexadecimal-REBOOT",
+  "api_base": "https://api.deepseek.com",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "requested_model": "deepseek-v4-pro",
+  "response_model_id": "deepseek-v4-pro",
+  "temperature": 0,
+  "top_p": 1,
+  "max_output_tokens": 256,
+  "timeout_ms": 300000,
+  "curriculum_path": "docs/preregistrations/generated/perc_real_model_validation_v1/curriculum.json",
+  "curriculum_sha256": "226ab99a7fff379ddc7a9f4d6ffb89f23a736629408d63ea2d5a926a51ee4c3b",
+  "source_revision": "TO_BE_BOUND_PUBLIC_COMMIT",
+  "output_directory": "docs/reproduction/perc-real-data-v1/output"
+}

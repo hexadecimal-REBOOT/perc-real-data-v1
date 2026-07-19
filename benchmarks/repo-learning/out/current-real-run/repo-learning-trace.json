@@ -1,0 +1,372 @@
+{
+  "generated_at": "2026-06-21T03:30:37.253Z",
+  "benchmark_session": {
+    "schema": "mumpix-benchmark-session-v1",
+    "session_id": "bench-mqn8bay9-6abbfd2b5534740d",
+    "created_at": "2026-06-21T03:30:37.233Z",
+    "out_dir": "/workspace/mumpixDB/benchmarks/repo-learning/out/current-real-run",
+    "task_instances": [
+      "repo-goal:bugfix"
+    ],
+    "config": {
+      "harness": "repo-learning",
+      "goal_type": "bugfix",
+      "execute": true,
+      "collapse_replay": true
+    },
+    "run_config": {
+      "repo_hash": "d9ef05a2c430a86fbaaab16986447dc680a7f24f9c870772f6726560499ad62e",
+      "validation_count": 5,
+      "collapse_count": 0,
+      "collapsed_graph_id": "repo-bugfix-v1",
+      "kv_total_slots": 11,
+      "kv_max_agents": 11,
+      "effective_agent_count": 7
+    },
+    "payload_sha256": "3008ab57c16f056fbb8978f8b4062bbed7aac44ea7b9147a16d174009c0587b0",
+    "quantum": {
+      "provider": "mumpix-quantum-sdk",
+      "signature_alg": "ML-DSA",
+      "public_key_b64": "GVdOM+NzdOskFFhIXhQWm9zhh1TBV7NWMxAT+QyDOLWdeJifL+B3qt+8+dxwwMOy6s1KgplgxpelGAxg5eBBynvcLwQbJkM9uA5G3yQp+P3fBWS9/pGhr69+On6rVpKWgsq5s4OKB1Xfel9/TkxXFv7ngscxcuKv4kK40jsbkxTC2szQ7Y/TeseYNqJ0jiT1tZA69uJUiD1RupZYXCp3ZL0ba1olAf3nlyuEpMQRnOTQsHVUdRbuvh3ANEHe5PrQRBe6UD2PqYGSxnqltt5DxqtPykl7ft23Rc8WIrMisB/ofipno8eyxEcHV1TsXVDhaurZxj6II+Sxc1vt/N5eXAP9wRZbJXIU+gH+Gr6xt1ScyyEY9i/2TqdgRn77L3X25gT4UE1JsVr1aVee19pGdJrpt8hl1bil0YyY2cWqS/FXC51TqnyYogA4cRXijtjV7P+w8kgXK1ecbiMsdFPYq/zkDIQ2z4T6gOdSqK+mWYlgCrOLrf7BfDsZIbdWWr35JvanAQlypMJz+fe0j8R+dDRmGIlGhdIgHrzwKo3PsciUumycFg4gEGWea3zsmn9Nf0lVFtZlX7DKrPGj/IuT582zEWd0XLyY/Pw8plQY0IsDcmxjE4+zyRzD8yG7Qa+x21atsE5Dg2jma/YUpAMNBuLDP/zOotGmI9X9MFqmi2s56lq+kSug/toE1yJh4+r8Juxbpj4rhObVWEjjsbEvPq6ywWQktLjLTjK7cisigSBZKKjOUS50l41bJ3PACBWlP5YbnGjSOVx9SqEU/fOVMmmrO/q0i2sFLoUy5tF3ZrZ1CiA/ADsj0engjPzNu/ufdyxXsbKyakMqSoYnQ3ys8vjVw2tyk70pLc3FGHuXqOuyWYxqZcDyPtIrcPZPuzOExrgbMiICf1ZJXd04+60wtsiPKeuVBcRIg+oFB+ff+nviCBorIpEUtLjzZeXhr/i8tXb4JOdxD3worPk5/ccGpeZDdoB5uq2AV88uVF4mCkmh1h0dv9hLd38ayHNE+ajYPTPph75cTwPOIcxX0cH4slbntFOHh/Nn1hfcZ6T0hfOMWZ0VgFOId2WQSm74WCnQ+UU325cfb9wTTLnUV3eo8kTFte1TTfKDkFA5S5XdoTkYHjRdelXUTqnEay5S4ISPQPTsK2NFAZdS8sZGd2UCLPywdkUKy2usSn+FXXzmmdG8ahILdQ8j3YiblMxv6C3IIqAZqllyMNS/CrX7Nx992ujCNisyIww+WDPfbUl4CBi+PtVtEJhOwHk4OHBQ6bs7M4RsbbncPk8AU9pgpKZJ+Y+DLYSmVIPQ9YlTgdy5x+EFJ7fjTgFTrjhNAgy9t03By9RPhWCa/35BGJbmrhZjHFQvI+LbDhSYjUCa+o7My//B2TMOoS3s0AQ+jfb4KodlaKWJF+TSGq1dBEJsa3/qBk+3SKxwZ7+BhNzXmuNFMV4jzaSDRCBZrBaaxM3NRbttiQ2A5+M5Wz2ebA5ceTEfDnWYhM9nVUYZQT62eqNVRDHFjbFnnGNKi87Z+lfVxPY1+wHf1jjo0FbmjjKL6gBVGX00JiLSRWx8uQc8S81X2c7CfGF9yeXGoahkn0SdUh5OcE3mupuua9r85iYbKJ6u/4fgEwWLESXBhkYEcdhhNeZMsLJNE7zoZO8+2uXbc2V6RHhDTexMpKFK4NXK/HR1trM9bKlZ1+qMlFd521erGfpz9OmN9TJiY0JnNTPQI1MzLO4x+NzcTJaQbHvvgJdGCQ==",
+      "signature_b64": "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",
+      "verified": true,
+      "mode": "ephemeral-key"
+    }
+  },
+  "profile": {
+    "repo_path": "/workspace/mumpixDB",
+    "repo_hash": "d9ef05a2c430a86fbaaab16986447dc680a7f24f9c870772f6726560499ad62e",
+    "files_scanned": 500,
+    "stacks": [
+      "node"
+    ],
+    "package_manager": "npm",
+    "package": {
+      "name": "mumpix-runtime-deps",
+      "private": true,
+      "scripts": {
+        "bench:learn": "npm run bench:promotion-history && npm run bench:learning-plan && npm run bench:verify",
+        "bench:verify": "node benchmarks/coding-memory/test-quantum-session.js && node benchmarks/coding-memory/test-promotion-history-session-integrity.js && node benchmarks/repo-learning/test-kv-pool.js && node benchmarks/repo-learning/test-repo-adapter.js && node benchmarks/check.js",
+        "bench:repo:test": "node benchmarks/repo-learning/test-repo-adapter.js",
+        "bench:promotion-history": "node benchmarks/coding-memory/analyze-promotion-history.js --discover=benchmarks/coding-memory/out --prompt-mode=minimal --profile=piecer --out=benchmarks/coding-memory/out/promotion-history-minimal-two-gene",
+        "bench:learning-plan": "node benchmarks/coding-memory/plan-promotion-learning.js"
+      },
+      "dependencies": [
+        "@noble/post-quantum",
+        "mumpix"
+      ],
+      "devDependencies": []
+    },
+    "ci_files": [
+      ".github/workflows/benchmarks.yml",
+      ".github/workflows/mumpix-package.yml"
+    ],
+    "entrypoints": [],
+    "notable_files": []
+  },
+  "goal_plan": {
+    "goal": "fix",
+    "goal_type": "bugfix",
+    "hypotheses": [
+      "Inspect failure path and nearby tests before editing.",
+      "Prefer minimal edits that preserve repo-local style.",
+      "Run required validation after each edit loop."
+    ],
+    "likely_files": [],
+    "validation_commands": [
+      {
+        "phase": "install",
+        "command": "npm ci --ignore-scripts",
+        "optional": true,
+        "network": true
+      },
+      {
+        "phase": "syntax",
+        "command": "node --check \"12HourExperiment-Final.js\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "node --check \"12HourResearchLoop.js\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "node --check \"2HourBaseline-Fixed.js\"",
+        "required": false
+      },
+      {
+        "phase": "syntax",
+        "command": "node --check \"BOX GP/boxgp-api-integration.js\"",
+        "required": false
+      }
+    ],
+    "agent_graph": {
+      "graph_id": "repo-bugfix-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "failure-reader",
+          "role": "reason over failing behavior"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 7
+    },
+    "kv_pool": {
+      "model_id": "devstral-local",
+      "total_slots": 11,
+      "max_agents": 11,
+      "available_slots": 11,
+      "active_leases": 0,
+      "ctx_tokens": 8192,
+      "zero_on_release": true,
+      "capacity_plan": {
+        "total_ram_gb": 48,
+        "reserve_ram_gb": 8,
+        "model_ram_gb": 18,
+        "kv_slot_ram_gb": 2,
+        "usable_for_slots_gb": 22,
+        "recommended_slots": 11,
+        "recommended_max_agents": 11,
+        "max_agents_cap": 16
+      },
+      "slots": [
+        {
+          "id": "kv-0",
+          "index": 0,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-1",
+          "index": 1,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-2",
+          "index": 2,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-3",
+          "index": 3,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-4",
+          "index": 4,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-5",
+          "index": 5,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-6",
+          "index": 6,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-7",
+          "index": 7,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-8",
+          "index": 8,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-9",
+          "index": 9,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        },
+        {
+          "id": "kv-10",
+          "index": 10,
+          "state": "free",
+          "lease_id": null,
+          "agent_id": null,
+          "generation": 0,
+          "zeroed_at": null
+        }
+      ]
+    },
+    "effective_agent_count": 7,
+    "learning_hooks": [
+      "store successful edit strategy as candidate policy",
+      "store failed validation motifs as avoid policies",
+      "promote only after three distinct signed sessions"
+    ]
+  },
+  "collapse_replay": {
+    "history_path": "/workspace/mumpixDB/benchmarks/coding-memory/out/promotion-history-minimal-two-gene/promotion-history.json",
+    "history_loaded": true,
+    "history_reason": "ok",
+    "agent_graph": {
+      "graph_id": "repo-bugfix-v1",
+      "nodes": [
+        {
+          "id": "orchestrator",
+          "role": "decompose goal and route subagents"
+        },
+        {
+          "id": "repo-profiler",
+          "role": "inspect stack, scripts, and entrypoints"
+        },
+        {
+          "id": "scanner",
+          "role": "scan likely files and failure surface"
+        },
+        {
+          "id": "failure-reader",
+          "role": "reason over failing behavior"
+        },
+        {
+          "id": "planner",
+          "role": "choose edit strategy"
+        },
+        {
+          "id": "validator",
+          "role": "select and interpret validation commands"
+        },
+        {
+          "id": "synthesizer",
+          "role": "compose final patch plan"
+        }
+      ],
+      "node_count": 7
+    },
+    "eligible_policy_count": 0,
+    "collapse_count": 0,
+    "collapses": [],
+    "skipped_policy_count": 2,
+    "note": "no eligible promoted policies; full graph remains required"
+  },
+  "validation_results": [
+    {
+      "phase": "syntax",
+      "command": "node --check \"12HourExperiment-Final.js\"",
+      "required": false,
+      "result": {
+        "command": "node --check \"12HourExperiment-Final.js\"",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 29,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    },
+    {
+      "phase": "syntax",
+      "command": "node --check \"12HourResearchLoop.js\"",
+      "required": false,
+      "result": {
+        "command": "node --check \"12HourResearchLoop.js\"",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 32,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    },
+    {
+      "phase": "syntax",
+      "command": "node --check \"2HourBaseline-Fixed.js\"",
+      "required": false,
+      "result": {
+        "command": "node --check \"2HourBaseline-Fixed.js\"",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 31,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    },
+    {
+      "phase": "syntax",
+      "command": "node --check \"BOX GP/boxgp-api-integration.js\"",
+      "required": false,
+      "result": {
+        "command": "node --check \"BOX GP/boxgp-api-integration.js\"",
+        "code": 0,
+        "signal": null,
+        "timed_out": false,
+        "wall_ms": 33,
+        "stdout_tail": "",
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "outcome": {
+    "executed": true,
+    "required_passed": true,
+    "trace_path": "/workspace/mumpixDB/benchmarks/repo-learning/out/current-real-run/repo-learning-trace.json"
+  }
+}

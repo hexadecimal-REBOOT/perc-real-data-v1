@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "reject",
+  "findings": [
+    {
+      "severity": "high",
+      "code": "SEMANTICALLY_INVALID_OUTPUTS_COUNT_AS_VALID",
+      "summary": "Outputs violating the frozen option and evidence domains can still enter efficacy denominators as valid pairs.",
+      "details": "The provider prompt requires conclusion to be a listed option_id and evidence_ids to come from the input, but validateCommitment checks only field types and lengths. Neither the runner nor the independent evaluator enforces those input-relative constraints. Consequently, an arbitrary nonempty conclusion or invented evidence ID is treated as a valid model action. On positive controls, two different arbitrary conclusions can be counted as a true positive rather than the required false negative for an invalid output, while the separate 0.80 accuracy gates still permit enough incorrect rows for the campaign to pass. JSON.parse also accepts duplicate-key commitment encodings without a canonical-response check. This bypasses the R3 remediation that invalid outputs continue without retry and count as false negatives or false positives. Add input-relative semantic validation in both runner and independent evaluator, reject ambiguous duplicate-key output objects, and add negative tests proving these outputs remain planned rows but cannot contribute TP or TN credit.",
+      "file_refs": ["perc/PreExecutionCommitmentCapture.js", "scripts/run-perc-provider-replication.cjs", "scripts/evaluate-perc-provider-replication.cjs", "test_perc_provider_replication.js"]
+    }
+  ],
+  "limitations": [
+    "Inspection was restricted to the review packet's named artifacts and directly imported local modules.",
+    "No campaign outputs or model calls exist, so provider behavior and genuine GitHub attestation bundles could not be examined.",
+    "Tests were inspected as review artifacts but were not executed after the request to conclude immediately.",
+    "The other highlighted R3 remediations are present: local outputs do not issue the feature claim; external social-independence adjudication remains required; the reviewed revision, curriculum, and gh verifier are policy-bound and externally anchored; archive extraction is absent; attestations precede the evidence walk; Actions and Node are pinned; platform context is recorded and checked; WAL JSONL is canonical; completion commitment hashes are verified; invalid model actions continue without retry; and transport or identity faults abort.",
+    "The verification-policy template remains deliberately unsealed, so runtime contact remains unauthorized regardless of this rejection."
+  ],
+  "claim_boundary_accepted": true,
+  "seal_ready": false
+}

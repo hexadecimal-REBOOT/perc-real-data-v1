@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "reject",
+  "findings": [
+    {
+      "severity": "critical",
+      "code": "UNTRUSTED_GH_STUB_EARNS_FEATURE_CLAIM",
+      "summary": "A local self-run with a forged attestation verifier can earn the beyond-reasonable-doubt verdict.",
+      "details": "The final verifier invokes an unbound `gh` executable from PATH and accepts any exit-zero response containing a nonempty JSON array without independently validating the returned attestation statements. The current full integration fixture explicitly installs a shell stub named `gh`, returns an arbitrary one-element array, constructs synthetic 162-event evidence and a self-generated report key, and receives `perc_feature_beyond_reasonable_doubt_supported`. This directly demonstrates that a self-run, self-hosted run, forged report, and forged attestation response can earn the independent claim when the verifier environment is controlled by the submitting principal. The attestation verifier and trust roots must be pinned and authenticated, statement claims must be independently inspected, and adversarial negative tests must reject fabricated, self-hosted, wrong-revision, wrong-workflow, and cross-run bundles.",
+      "file_refs": ["scripts/verify-perc-independent-report.cjs", "test_perc_provider_replication.js", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "critical",
+      "code": "SAME_PRINCIPAL_ALIAS_CAN_EARN_INDEPENDENT_CLASS",
+      "summary": "A principal controlling a second GitHub owner can self-classify as independent.",
+      "details": "Independence is decided by comparing the report repository owner string with the single hard-coded original owner and accepting a fixed self-declaration. The exact original owner is correctly rejected, but the same human or organization can operate another account or organization, run on GitHub-hosted infrastructure, sign the declaration, and receive the independent class. GitHub provenance authenticates the public account and workflow, not absence of common control. The preregistration says a same-principal run must not qualify and describes social independence as a reviewer judgment, yet the verifier automatically issues the beyond-reasonable-doubt verdict without an external independence adjudication.",
+      "file_refs": ["scripts/create-perc-independent-report.cjs", "scripts/verify-perc-independent-report.cjs", "test_perc_provider_replication.js", "docs/reproduction/perc-real-data-v1/README.md", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "high",
+      "code": "REVIEWED_REVISION_IS_CALLER_SELECTED",
+      "summary": "An attested modified source revision can earn the feature claim.",
+      "details": "The only trusted revision value is the caller-provided `--expected-source-revision`; any 40-character SHA-1 is accepted and then used consistently for report, WAL, and attestation checks. No reviewed revision, release manifest, frozen curriculum digest, or reviewed artifact set is independently pinned by the final verifier. A modified revision can replace the workflow or runner with an evidence synthesizer, obtain legitimate GitHub-hosted attestations for that modified commit, and pass when its own SHA is supplied. The provider evaluator compounds this by accepting a config-self-bound curriculum path and digest rather than the preregistered curriculum digest. The final claim gate needs an immutable out-of-band reviewed manifest or equivalent trust root that the submitter cannot choose.",
+      "file_refs": ["scripts/verify-perc-independent-report.cjs", "scripts/evaluate-perc-provider-replication.cjs", "scripts/bind-perc-provider-replication.cjs", "docs/reproduction/perc-real-data-v1/README.md", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "high",
+      "code": "UNTRUSTED_ARCHIVE_EXTRACTED_BEFORE_ATTESTATION",
+      "summary": "A forged package reaches unsafe tar extraction before provenance is authenticated.",
+      "details": "The final verifier extracts the evidence archive before verifying either GitHub attestation. `safeExtract` checks only entry names for absolute paths and `..`; it does not reject symlinks, hardlinks, device entries, unsafe link targets, duplicate entries, or extraction-size abuse. An attacker can supply an arbitrarily signed report whose evidence hash matches a malicious tarball and reach this extraction path before attestation failure. Depending on tar behavior, this can overwrite files outside the temporary directory or modify the verifier environment before `gh` executes. Attest the archive before extraction and use a structured extractor that rejects all non-regular entries, duplicate paths, unsafe links, and excessive sizes.",
+      "file_refs": ["scripts/verify-perc-independent-report.cjs", "test_perc_provider_replication.js"]
+    },
+    {
+      "severity": "high",
+      "code": "CI_ATTESTATION_RUNTIME_NOT_FROZEN",
+      "summary": "The reviewed source revision does not freeze the code and runtime producing attestations.",
+      "details": "The workflow uses mutable action tags (`actions/checkout@v4`, `actions/setup-node@v4`, `actions/attest-build-provenance@v2`, and `actions/upload-artifact@v4`), a moving `node-version: 22`, and a mutable `ubuntu-24.04` image. A later tag or runner-image change can alter checkout, execution, or attestation behavior while provenance still names the same reviewed repository revision. This undermines the exact-revision and reproducibility assumptions for a beyond-reasonable-doubt claim. Third-party actions must be pinned to full commit digests and the execution/runtime identity must be bound or the claim narrowed accordingly.",
+      "file_refs": [".github/workflows/perc-independent-replication.yml", "docs/reproduction/perc-real-data-v1/README.md", "docs/preregistrations/perc_real_model_validation_v1.md"]
+    },
+    {
+      "severity": "medium",
+      "code": "WAL_ACCEPTS_AMBIGUOUS_JSONL_ENCODINGS",
+      "summary": "Blank records and duplicate JSON keys do not fail closed.",
+      "details": "The WAL verifier splits on newlines and discards every empty line, then hashes the parsed object rather than requiring each raw record to equal its canonical encoding. Read-only probes confirmed that a WAL containing blank records and a record with duplicate `sequence` keys is accepted. Partial non-newline tails are correctly rejected, but these ambiguous or malformed encodings violate strict JSONL expectations and can conceal differences between raw bytes and verified event semantics. Require one nonempty canonical JSON object per line and reject duplicate keys.",
+      "file_refs": ["perc/PreExecutionCommitmentCapture.js", "test_perc_commitment_capture.js"]
+    },
+    {
+      "severity": "medium",
+      "code": "PROVIDER_COMPLETION_HASH_NOT_FULLY_VERIFIED",
+      "summary": "The provider evaluator ignores a commitment hash carried by completion events.",
+      "details": "The evaluator verifies the commitment event hash, archived commitment, completion output hash, input hashes, and commitment-event reference, but never checks `execution_completed.payload.commitment_sha256`. That field may be arbitrary while protocol integrity still passes. This does not by itself change the recomputed detector result, but it contradicts the all-bindings-verified claim and leaves a load-bearing verifier field untested. The evaluator should require it to equal the archived commitment digest and tests should mutate it.",
+      "file_refs": ["scripts/evaluate-perc-provider-replication.cjs", "perc/PreExecutionCommitmentCapture.js", "test_perc_provider_replication.js"]
+    },
+    {
+      "severity": "medium",
+      "code": "VALID_PAIR_CONDITIONING_CAN_IMPROVE_LOCAL_RATES",
+      "summary": "Selective invalid outputs can improve local sensitivity and specificity.",
+      "details": "Oracle correctness no longer selects detector rows, which fixes the original tautology. However, sensitivity and specificity still exclude contract-invalid pairs while allowing up to one invalid pair per stratum arm and four per aggregate arm. Selectively invalidating prospective errors can therefore improve the reported rates; aggregate accuracy gates do not prevent that selection. The provider workflow currently aborts on any invalid output, so this issue primarily affects the local self-run tier, but the claim that local rates cover the complete elicitation path should be narrowed or invalid pairs should count as detector failures in a preregistered direction.",
+      "file_refs": ["docs/preregistrations/perc_real_model_validation_v1.md", "scripts/evaluate-perc-real-data-campaign.cjs", "scripts/run-perc-provider-replication.cjs"]
+    }
+  ],
+  "limitations": [
+    "Inspection was restricted to the review packet's named artifacts, its curriculum-bound benchmark and 20 trace files, and directly imported local modules.",
+    "No campaign outputs or live model exchanges exist; the static receipt reports zero campaign events and zero campaign model calls.",
+    "The current source includes exact 162-event provider lifecycle checks and a full final-verifier replay fixture; the fixture uses a fabricated PATH-level `gh` implementation rather than a genuine GitHub attestation bundle.",
+    "The checked write loop, file fsync, first-WAL-creation directory fsync, action ordering, partial-tail rejection, and associated core tests are present, but post-run bytes cannot independently prove that historical kernel flushes preceded an action.",
+    "The curriculum contains 60 historical LongMemEval benchmark trials and 20 separately reported historical operational repository-trace trials; none are live production-user traffic.",
+    "The thresholds describe performance on this frozen 80-pair curriculum and do not support population-level generalization or statistical certainty beyond that exact scope."
+  ],
+  "claim_boundary_accepted": false,
+  "seal_ready": false
+}

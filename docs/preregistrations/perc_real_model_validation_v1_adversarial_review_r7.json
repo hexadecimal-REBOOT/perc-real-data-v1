@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_public_redaction_review",
+  "verdict": "approve",
+  "findings": [],
+  "limitations": [
+    "Review was read-only and limited to the latest public-redaction apparatus and its direct imports.",
+    "No provider contact, model call, publication, or campaign evidence occurred during review.",
+    "The reviewer identity is context-asserted rather than cryptographically bound to a civil identity.",
+    "Secret scanning was heuristic; exact raw-byte bindings and private-path rejection are the mechanical controls.",
+    "Historical operational-trace authenticity beyond the checked-in repository evidence was not independently established."
+  ],
+  "claim_boundary_preserved": true,
+  "publication_safe": true,
+  "provider_contact_safe": true
+}

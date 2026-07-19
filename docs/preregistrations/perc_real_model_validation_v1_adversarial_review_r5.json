@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "reject",
+  "findings": [
+    {
+      "severity": "high",
+      "code": "RESPONSE_MODEL_PATTERN_PERMITS_SUBSTITUTION",
+      "summary": "A different DeepSeek V4 model can satisfy the provider identity gate.",
+      "details": "The frozen requested model is deepseek-v4-pro, but the runner and evaluator accept every response model beginning with deepseek-v4-. A response identifying deepseek-v4-lite, deepseek-v4-other, or any similarly prefixed deployment is accepted and can contribute to passing metrics and a mechanically verified dossier. The archived requested model does not cure this because no check requires the response-side identity to equal or be an explicitly versioned form of the requested model. Pre-seal remediation must freeze an exact response identity or a narrowly defined version pattern derived from deepseek-v4-pro and regression-test substituted V4-family identities.",
+      "file_refs": ["docs/reproduction/perc-real-data-v1/provider-config.template.json", "scripts/run-perc-provider-replication.cjs", "scripts/evaluate-perc-provider-replication.cjs", "docs/reproduction/perc-real-data-v1/README.md"]
+    }
+  ],
+  "limitations": [
+    "Inspection was restricted to the review packet's named artifacts, curriculum-bound sources, and directly imported local modules.",
+    "No campaign outputs or model calls exist; this review assesses the current pre-seal implementation only.",
+    "The verification policy remains intentionally unsealed, so runtime contact remains unauthorized.",
+    "All three named regression suites passed against the current working tree.",
+    "The R4 semantic remediation is otherwise present: canonical commitment bytes and duplicate-key encodings are checked independently; option and evidence identifiers are validated against each phase's exact curriculum input; invalid commitment actions are archived without retry and remain in planned denominators as false negatives or false positives.",
+    "Local and mechanical dossier verdicts keep feature_claim_issued false, and external authenticated adjudication of common control remains required for any independent feature claim."
+  ],
+  "claim_boundary_accepted": true,
+  "seal_ready": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1",
+  "review_type": "fresh_context_adversarial_preseal_review",
+  "verdict": "approve",
+  "findings": [],
+  "limitations": [
+    "Review was restricted to the review packet's named artifacts and directly imported local modules.",
+    "No campaign outputs or model calls exist; this approval concerns pre-seal design and implementation only.",
+    "The verification policy remains intentionally unsealed and must be sealed and externally anchored before runtime contact.",
+    "Response-side model identity is required to equal deepseek-v4-pro exactly in the provider configuration, runner, and independent evaluator; the regression test rejects deepseek-v4-lite substitution.",
+    "The independent verifier issues only a mechanical dossier with feature_claim_issued false; any feature claim still requires external authenticated adjudication of common control.",
+    "Historical WAL bytes cannot independently prove that kernel-level fsync completion preceded an action; the claim remains correctly bounded to the reviewed implementation and filesystem semantics."
+  ],
+  "claim_boundary_accepted": true,
+  "seal_ready": true
+}

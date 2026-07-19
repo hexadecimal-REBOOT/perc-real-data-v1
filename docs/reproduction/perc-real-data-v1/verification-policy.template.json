@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "campaign": "perc_real_model_validation_v1_independent_replication",
+  "status": "unsealed_review_policy",
+  "reviewed_source_revision": "TO_BE_BOUND_AFTER_PUBLIC_COMMIT",
+  "curriculum_sha256": "226ab99a7fff379ddc7a9f4d6ffb89f23a736629408d63ea2d5a926a51ee4c3b",
+  "original_principal_github_owner": "hexadecimal-REBOOT",
+  "workflow_path": ".github/workflows/perc-independent-replication.yml",
+  "gh_attestation_verifier": {
+    "version": "TO_BE_BOUND",
+    "executable_sha256": "TO_BE_BOUND"
+  },
+  "external_anchor": {
+    "receipt_path": "TO_BE_BOUND"
+  }
+}

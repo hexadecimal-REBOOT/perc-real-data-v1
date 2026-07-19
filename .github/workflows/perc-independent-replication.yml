@@ -1,0 +1,69 @@
+name: PERC independent real-data replication
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.17.0
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Verify frozen PERC package
+        run: npm run perc:test && npm run perc:verify-static
+      - name: Run provider replication
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          node scripts/bind-perc-provider-replication.cjs \
+            --template docs/reproduction/perc-real-data-v1/provider-config.template.json \
+            --output docs/reproduction/perc-real-data-v1/provider-config.json \
+            --source-revision "$GITHUB_SHA"
+          node scripts/run-perc-provider-replication.cjs \
+            --config docs/reproduction/perc-real-data-v1/provider-config.json
+      - name: Evaluate provider replication
+        run: node scripts/evaluate-perc-provider-replication.cjs --config docs/reproduction/perc-real-data-v1/provider-config.json --output docs/reproduction/perc-real-data-v1/output/evaluation.json
+      - name: Build immutable evidence manifest
+        run: node scripts/create-perc-evidence-manifest.cjs --output evidence-manifest.json
+      - name: Sign accountable replication report
+        env:
+          PERC_REPORT_SIGNING_KEY_PEM_B64: ${{ secrets.PERC_REPORT_SIGNING_KEY_PEM_B64 }}
+        run: >-
+          node scripts/create-perc-independent-report.cjs
+          --config docs/reproduction/perc-real-data-v1/provider-config.json
+          --evaluation docs/reproduction/perc-real-data-v1/output/evaluation.json
+          --evidence-manifest evidence-manifest.json
+          --output independent-report.json
+          --github-repository "$GITHUB_REPOSITORY"
+          --github-run-id "$GITHUB_RUN_ID"
+          --private-key-env PERC_REPORT_SIGNING_KEY_PEM_B64
+      - name: Attest evidence manifest
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be
+        with:
+          subject-path: evidence-manifest.json
+      - name: Attest signed report
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be
+        with:
+          subject-path: independent-report.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: perc-real-data-v1-reproduction
+          path: |
+            docs/reproduction/perc-real-data-v1/output
+            docs/reproduction/perc-real-data-v1/provider-config.json
+            docs/preregistrations/generated/perc_real_model_validation_v1/curriculum.json
+            evidence-manifest.json
+            independent-report.json
+          if-no-files-found: error
